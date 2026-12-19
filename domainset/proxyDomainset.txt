@@ -1,2830 +1,2630 @@
-payload:
-  # #
-   # 1800 flowers (@!cn)
-    .1800flowers.com
+# payload:
+# #
+# 1800 flowers (@!cn)
+.1800flowers.com
 
-    .1800flowers.7ymy.net
-    .1800flowers.attn.tv
-    .z1800flowers3276921z.btttag.com
-    .zn8gre3bdrts5wjr3-1800flowers.siteintercept.qualtrics.com
+.1800flowers.7ymy.net
+.1800flowers.attn.tv
+.z1800flowers3276921z.btttag.com
+.zn8gre3bdrts5wjr3-1800flowers.siteintercept.qualtrics.com
 
-   # 14news
-    .14news.com
-  
-    .gray-wfie-prod.cdn.arcpublishing.com
+# 14news
+.14news.com
 
-   # 2048.info
-    .2048.info
-    .img.2048.spa
+.gray-wfie-prod.cdn.arcpublishing.com
 
-   # 21st.dev
-    .21st.dev
+# 2048.info
+.2048.info
+.img.2048.spa
 
-   # 2miners
-    .2miners.com
+# 21st.dev
+.21st.dev
 
-   # 4k video downloader
-    .4kdownload.com
+# 2miners
+.2miners.com
 
-  # a
-   # aaos
-    .aaos.org
+# 4k video downloader
+.4kdownload.com
 
-   # abc.net.au
-    .abc.net.au
+# a
+# aaos
+.aaos.org
 
-   # abeka
-    .abeka.com
+# abc.net.au
+.abc.net.au
 
-   # soton.ac.uk
-    .student-selfservice.soton.ac.uk
+# abeka
+.abeka.com
 
-   # acast
-    .acast.com
+# soton.ac.uk
+.student-selfservice.soton.ac.uk
 
-   # acipayonline
-    .acipayonline.com
+# acast
+.acast.com
 
-   # acuityscheduling
-    .acuityscheduling.com
+# acipayonline
+.acipayonline.com
 
-   # addepar
-    .addepar.com
+# acuityscheduling
+.acuityscheduling.com
 
-    .id.addepar.com
-    .matrixpcg.addepar.com
+# addepar
+.addepar.com
 
-   # agoda
-    .agoda.com
+.id.addepar.com
+.matrixpcg.addepar.com
 
-    .pix6.agoda.net
-    .mtagm.agoda.com
-    .img.agoda.net
-    .cdn6.agoda.net
-    .cdn0.agoda.net
-    .bento.agoda.com
-
-   # ai art
-    .craiyon.com
-    .hotpot.ai
-    .nightcafe.studio
+# agoda
+.agoda.com
 
-   # aicoin
-    .aicoin.com
+.pix6.agoda.net
+.mtagm.agoda.com
+.img.agoda.net
+.cdn6.agoda.net
+.cdn0.agoda.net
+.bento.agoda.com
 
-   # airalo
-    .airalo.com
+# ai art
+.craiyon.com
+.hotpot.ai
+.nightcafe.studio
 
-   # airasia
-    .airasia.ck123.io
-    .airasia.com
-    .airasia.gw-dv.vip
-    .payment.airasia.com
-    .payment.apiairasia.com
-    .sso-widget.airasia.com
-    .ssor.airasia.com
-    .static.airasia.com
+# aicoin
+.aicoin.com
 
-   # airbyte
-    .airbyte.com
+# airalo
+.airalo.com
 
-   # akamai technologies
-    # AS16625 - Akamai Technologies, Inc.
+# airasia
+.airasia.ck123.io
+.airasia.com
+.airasia.gw-dv.vip
+.payment.airasia.com
+.payment.apiairasia.com
+.sso-widget.airasia.com
+.ssor.airasia.com
+.static.airasia.com
 
-   # alchemer
-    .alchemer.com
+# airbyte
+.airbyte.com
 
-   # allegroningers
-    .allegroningers.nl
+# ait
+.ait.org.tw
 
-   # allsetlearning (@!cn)
-    .allsetlearning.com
+# akamai technologies
+# AS16625 - Akamai Technologies, Inc.
 
-   # aloyoga
-    .aloyoga.com
+# alchemer
+.alchemer.com
 
-   # alpineschools.org
-    .alpineschools.org
+# allegroningers
+.allegroningers.nl
 
-   # amagi
-    .amagi.tv
+# allsetlearning (@!cn)
+.allsetlearning.com
 
-   # amc
-    .amc.com
-    .amcn.com
-    .amcnetworks.com
-    .amcplus.com
-    .e5a6ae085b6c43020dea230eb0c0ecc33a188227507da97b8ecc05eb8beace6.us-east-1.prod.service.minerva.devices.a2z.com
+# aloyoga
+.aloyoga.com
 
-   # americanexpress.com (@test)
-    .americanexpress.com
+# alpineschools.org
+.alpineschools.org
 
-   # amplitude (@!cn)
-    # 2025-11-01
-    .amplitude.com
+# amagi
+.amagi.tv
 
-   # ancestry
-    .ancestry.co.uk
-    .ancestry.com
-    .ancestrycdn.com
+# amc
+.amc.com
+.amcn.com
+.amcnetworks.com
+.amcplus.com
+.e5a6ae085b6c43020dea230eb0c0ecc33a188227507da97b8ecc05eb8beace6.us-east-1.prod.service.minerva.devices.a2z.com
 
-   # annas-archive
-    # . .annas-archive
-    .annas-archive.gd
-    .annas-archive.gl
-    .annas-archive.li
-    .annas-archive.pk
+# americanexpress.com (@test)
+.americanexpress.com
 
-   # anikai
-    .anikai.to
+# ancestry
+.ancestry.co.uk
+.ancestry.com
+.ancestrycdn.com
 
-   # aniview
-    .aniview.com
+# annas-archive
+# . .annas-archive
+.annas-archive.gd
+.annas-archive.gl
+.annas-archive.pk
 
-   # apkpure
-    .apkpure.net
+# anikai
+.anikai.to
 
-   # apple
-    # .amp-api.podcasts.apple.com
-    # .api.spreaker.com
-    # .chrt.fm
-    # .dts.podtrac.com
-    # .pdst.fm
-    # .podcasts.apple.com
-    # .podtrac.com
+# aniview
+.aniview.com
 
-   # appledaily
-    .appledaily.tw
+# apple
+# .api.spreaker.com
+# .chrt.fm
+# .dts.podtrac.com
+# .pdst.fm
+# .podcasts.apple.com
+# .podtrac.com
 
-   # applitrack
-    .applitrack.com
+# appledaily
+.appledaily.tw
 
-   # appspot, Others
-    # .feelinsonice-hrd.appspot.com
-    # .feelinsonice.appspot.com
-    # .sc-analytics.appspot.com
+# applitrack
+.applitrack.com
 
-   # archiveofourown (@test)
-    .archiveofourown.org
+# appspot, Others
+# .feelinsonice-hrd.appspot.com
+# .feelinsonice.appspot.com
+# .sc-analytics.appspot.com
 
-   # arkoselabs
-    .client-api.arkoselabs.com
-    .iframe.arkoselabs.com
+# arkoselabs
+.client-api.arkoselabs.com
+.iframe.arkoselabs.com
 
-   # art19
-    .art19.com
+# art19
+.art19.com
 
-   # ashleymadison
-    .ashleymadison.com
+# ashleymadison
+.ashleymadison.com
 
-   # asinsight (@test)
-    .asinsight.com
+# asinsight (@test)
+.asinsight.com
 
-   # asterdex
-    .asterdex.com
+# asterdex
+.asterdex.com
 
-   # astrill
-    .astrill.com
+# astrill
+.astrill.com
 
-   # at-tps.org
-    .at-tps.org
-    .tps-support.b-cdn.net
+# at-tps.org
+.at-tps.org
+.tps-support.b-cdn.net
 
-   # atlas-games
-    .atlas-games.com
+# atlas-games
+.atlas-games.com
 
-   # atmeta
-    .atmeta.com
+# aviationa2z.com (@test)
+.aviationa2z.com
 
-   # aviationa2z.com (@test)
-    .aviationa2z.com
+# b
 
-  # b
-   # b-cdn.net
-    .b-cdn.net
+# badoo
+.badoocdn.com
+.badoo.com
+.badoo.app
 
-   # badoo
-    .badoocdn.com
-    .badoo.com
-    .badoo.app
+# bankaool
+.bankaool.com
 
-   # bandwagonhost
-    # . .64clouds
-    .64clouds.com
+# barnesandnoble
+.barnesandnoble.com
 
-   # bankaool
-    .bankaool.com
+# beats saber
+.beatsaver.com
+.bsaber.com
+.scoresaber.com
+.skystudioapps.com
 
-   # barnesandnoble
-    .barnesandnoble.com
+# beetalk
+# . .beetalk
 
-   # beats saber
-    .beatsaver.com
-    .bsaber.com
-    .scoresaber.com
-    .skystudioapps.com
-    .e-hentai.org
+# behance
+.behance.com
 
-   # beetalk
-    # . .beetalk
+# beinsports
+.connect-us.beinsports.com
 
-   # behance
-    .behance.com
+.beinsports.com
 
-   # beinsports
-    .connect-us.beinsports.com
+# besd.net
+.besd.net
 
-    .beinsports.com
+# betterplan
+.betterplan.cl
 
-   # besd.net
-    .besd.net
+# bible
+.bible.com
+.app.link
 
-   # betterplan
-    .betterplan.cl
+# bibleproject (@!cn)
+.bibleproject.com
+.imagekit.io
+.mux.com
+.ik.imagekit.io
 
-   # bible
-    .bible.com
-    .app.link
+# bice
+.banco.bice.cl
+.bice.cl
+.modyocdn.com
 
-   # bibleproject (@!cn)
-    .bibleproject.com
-    .imagekit.io
-    .mux.com
-    .ik.imagekit.io
+# bing
+# Bing rules originates from this yaml file
+# .global.bing.com
 
-   # bice
-    .banco.bice.cl
-    .bice.cl
-    .modyocdn.com
+# bisepinnovations
+.bisepinnovations.com
 
-   # bing
-    # Bing rules originates from this yaml file
-    # .global.bing.com
+# bitcointalk
+.bitcointalk.org
 
-   # bisepinnovations
-    .bisepinnovations.com
+# bitmain
+.bitmain.com
 
-   # bitcointalk
-    .bitcointalk.org
+# bittorrent
+.bittorrent.com
 
-   # bitmain
-    .bitmain.com
+# blockscout
+.blockscout.com
 
-   # bittorrent
-    .bittorrent.com
+# bloomberg
+.bloom.bg
+.bloombergdfpcw4670778881.s.moatpixel.com
+.compass.bloomberg.com
+.coordinator.cm.bloomberg.com
+.login.bloomberg.com
+.personalization.bloomberg.com
+.sourcepointcmp.bloomberg.com
 
-   # blockscout
-    .blockscout.com
+# BMO
+.apptentive.com
+.bmo.com
+.bmofinancial.demdex.net
 
-   # bloomberg
-    .bloom.bg
-    .bloombergdfpcw4670778881.s.moatpixel.com
-    .compass.bloomberg.com
-    .coordinator.cm.bloomberg.com
-    .login.bloomberg.com
-    .personalization.bloomberg.com
-    .sourcepointcmp.bloomberg.com
+# bmwusa
+.idresgraph.bmwusa.com
 
-   # BMO
-    .apptentive.com
-    .bmo.com
-    .bmofinancial.demdex.net
+# boo.world
+.boo.world
 
-   # bmwusa
-    .idresgraph.bmwusa.com
+# box
+.box.com
 
-   # boo.world
-    .boo.world
+# broadbandgenie.co.uk
+.broadbandgenie.co.uk
 
-   # box
-    .box.com
+# bulbagarden.net
+.bulbagarden.net
+.bulbapedia.bulbagarden.net
 
-   # broadbandgenie.co.uk
-    .broadbandgenie.co.uk
+# bullish
+.bullish.com
 
-   # bulbagarden.net
-    .bulbagarden.net
-    .bulbapedia.bulbagarden.net
+# buly
+.buly.kr
 
-   # bullish
-    .bullish.com
+# bun (@test)
+.bun.com
 
-   # buly
-    .buly.kr
+# c
+# caliva
+.caliva.com
 
-   # bun (@test)
-    .bun.com
+# callannie.ai
+.callannie.ai
 
-  # c
-   # caliva
-    .caliva.com
+# candy.ai
+.candy.ai
 
-   # callannie.ai
-    .callannie.ai
+# canyonsdistrict.org
+.canyonsdistrict.org
 
-   # candy.ai
-    .candy.ai
+# capcut
+.capcutapi.com
 
-   # canva
-    .canva.com
+# cargurus
+.cargurus.com
 
-   # canyonsdistrict.org
-    .canyonsdistrict.org
+# cars
+.cars.com
 
-   # capcut
-    .capcut.com
-    .capcutapi.com
+# carneysandoe
+.carneysandoe.com
 
-   # cargurus
-    .cargurus.com
+# cbex18
+.cbex18.com
 
-   # cars
-    .cars.com
+# cdw
+.cdw.com
 
-   # carneysandoe
-    .carneysandoe.com
+# cebupacificair
+.cebupacificair.com
 
-   # cbex18
-    .cbex18.com
+.soar.cebupacificair.com
 
-   # cdw
-    .cdw.com
+# cedexis
+.cedexis-test.com
+.p29.cedexis-test.com
 
-   # cebupacificair
-    .cebupacificair.com
+# celcius network
+.celsius.network
+.g9zdov47b9.execute-api.us-east-1.amazonaws.com
 
-    .soar.cebupacificair.com
+# celebsunmasked
+.celebsunmasked.com
 
-   # cedexis
-    .cedexis-test.com
-    .p29.cedexis-test.com
+# cerebras
+.cloud.cerebras.ai
 
-   # celcius network
-    .celsius.network
-    .g9zdov47b9.execute-api.us-east-1.amazonaws.com
+# character.ai
+.beta.character.ai
 
-   # celebsunmasked
-    .celebsunmasked.com
+# charlestoncounty.org
+.charlestoncounty.org
 
-   # character.ai
-    .beta.character.ai
+# chase (@test)
+.chase.com
 
-   # charlestoncounty.org
-    .charlestoncounty.org
+# chatbotapp.ai (@!cn)
+.chatbotapp.ai
 
-   # chase (@test)
-    .chase.com
+# cherryvpn.net
+.cherryvpn.net
 
-   # chatbotapp.ai (@!cn)
-    .chatbotapp.ai
+# chia
+.chia.net
+.chiacalculator.com
 
-   # cherryvpn.net
-    .cherryvpn.net
+# choosemuse
+.choosemuse.com
+.interaxon.ca
 
-   # chia
-    .chia.net
-    .chiacalculator.com
+# chunman4
+.chunman4.com
 
-   # choosemuse
-    .choosemuse.com
-    .interaxon.ca
+# cipc.co.za
+.cipc.co.za
 
-   # chunman4
-    .chunman4.com
+# clash
+.clash.la
 
-   # cipc.co.za
-    .cipc.co.za
+# clemson university
+.clemson.edu
 
-   # civitai
-    .civitai.com
+# clickbank (@!cn)
+.clickbank.com
 
-   # clash
-    .clash.la
+# clickup
+.clickup.com
+.app.clickup.com
 
-   # claudemcpcontent
-    .claudemcpcontent.com
+# cloudflare
+.a.nel.cloudflare.com
+# .ajax.cloudflare.com
+# .api.ip.sb.cdn.cloudflare.net
+# .cdnjs.cloudflare.com
 
-   # clemson university
-    .clemson.edu
+# cloudflare IP-CIDR
+# AS13335 - Cloudflare, Inc.
 
-   # clickbank (@!cn)
-    .clickbank.com
+# cmtassociation
+.cmtassociation.org
 
-   # clickup
-    .clickup.com
-    .app.clickup.com
+# cnbeta
+.cnbeta.com
+.cnbeta.com.tw
+.cnbetacdn.com
 
-   # cloudflare
-    .a.nel.cloudflare.com
-    # .ajax.cloudflare.com
-    # .api.ip.sb.cdn.cloudflare.net
-    # .cdnjs.cloudflare.com
+# co.uk
+# . .co.uk
 
-    # cloudflare IP-CIDR
-    # AS13335 - Cloudflare, Inc.
+# cochyi
+.ouchyi.support
 
-   # cmtassociation
-    .cmtassociation.org
+# codepen
+.codepen.io
 
-   # cnbeta
-    .cnbeta.com
-    .cnbeta.com.tw
-    .cnbetacdn.com
+# coinbase
+.coinbasecdn.net
 
-   # co.uk
-    # . .co.uk
+.as.coinbase.com
+.assets.coinbase.com
+.dynamic-assets.coinbase.com
+.sessions.coinbase.com
+.static-assets.coinbase.com
 
-   # cochyi
-    .ouchyi.support
+# coincodex
+.coincodex.com
 
-   # codepen
-    .codepen.io
+# coingecko
+.assets.coingecko.com
+.static.coingecko.com
 
-   # coinbase
-    .coinbasecdn.net
+# coinmarketcap
+.coinwarz.com
 
-    .as.coinbase.com
-    .assets.coinbase.com
-    .dynamic-assets.coinbase.com
-    .sessions.coinbase.com
-    .static-assets.coinbase.com
+# companiesmarketcap (@test)
+.companiesmarketcap.com
 
-   # coindesk
-    .coindesk.com
+# complio
+.complio.com
 
-   # coincodex
-    .coincodex.com
+.liberty.complio.com
 
-   # coingecko
-    .coingecko.com
+# copilot.microsoft
+.sydney.bing.com
 
-    .assets.coingecko.com
-    .static.coingecko.com
+# corehighered
+.corehighered.com
 
-   # coinmarketcap
-    .coinwarz.com
-    .coinmarketcap.com
+# corelogic
+.corelogic.com
 
-   # companiesmarketcap (@test)
-    .companiesmarketcap.com
+# coveredca.com (@!cn)
+.coveredca.com
 
-   # complio
-    .complio.com
+# crazypool
+.crazypool.org
 
-    .liberty.complio.com
+# createaiasian
+.api.createporn.com
+.imgpog.com
 
-   # copilot.microsoft
-    .copilot.microsoft.com
-    .sydney.bing.com
+# creditone bank
+.creditone.com
+.creditonebank.com
+.getcreditone.com
 
-   # corehighered
-    .corehighered.com
+# crplay (@!cn)
+.crplay.tv
+.crplaytv.com
 
-   # corelogic
-    .corelogic.com
+# cryptotools.net
+.cryptotools.net
 
-   # coupang (@test)
-    .coupang.com
+# csl.edu
+.csl.edu
 
-   # coveredca.com (@!cn)
-    .coveredca.com
+# cults3d (@!cn)
+.cults3d.com
 
-   # coze
-    .coze.com
+# culturalvistas.org
+.culturalvistas.org
 
-   # crazypool
-    .crazypool.org
+# culture.tw
+.culture.tw
 
-   # createaiasian
-    .api.createporn.com
-    .imgpog.com
+# curtin university
+.curtin.edu.au
+.pcdn.co
 
-   # creditkarma
-    .creditkarma.com
+# cutout.pro
+.cutout.pro
 
-   # creditone bank
-    .creditone.com
-    .creditonebank.com
-    .getcreditone.com
+# cvs
+.cvs.com
 
-   # crockblock
-    .crocoblock.com
+.cdn.appdynamics.com
+.images.ctfassets.net
 
-   # crplay (@!cn)
-    .crplay.tv
-    .crplaytv.com
+# cwtv
+.cwtv.com
 
-   # cryptocompare
-    .cryptocompare.com
+.images.cwtv.com
 
-   # cryptotools.net
-    .cryptotools.net
+# cyberbackgroundchecks
+.cyberbackgroundchecks.com
 
-   # csl.edu
-    .csl.edu
+# cyberspatial
+.cyberspatial.com
 
-   # cults3d (@!cn)
-    .cults3d.com
+# d
+# dailysports
+.dailysports.net
 
-   # culturalvistas.org
-    .culturalvistas.org
+# darpa
+.darpa.mil
 
-   # culture.tw
-    .culture.tw
+# datarova (@test)
+.datarova.com
 
-   # curtin university
-    .curtin.edu.au
-    .pcdn.co
+# deadline
+.deadline.com
 
-   # cutout.pro
-    .cutout.pro
+# deepmind
+# alphafold
+.alphafoldserver.com
 
-   # cvs
-    .cvs.com
+# dexscreener
+.dexscreener.com
 
-    .cdn.appdynamics.com
-    .images.ctfassets.net
+# dfas.mil
+.dfas.mil
+.mypay.dfas.mil
 
-   # cwtv
-    .cwtv.com
+# diamondbackonline
+.diamondbackonline.com
 
-    .images.cwtv.com
+# directenergy
+.directenergy.com
 
-   # cyberbackgroundchecks
-    .cyberbackgroundchecks.com
+# dirtrab.cl
+.dirtrab.cl
 
-   # cyberspatial
-    .cyberspatial.com
+# disneyplus
+# .bam.nr-data.net
+# .cdn.registerdisney.go.com
+# .d9.flashtalking.com
+# .dssott.com.akamaized.net
+# .search-api-disney.bamgrid.com
+# .starwave.com
 
-  # d
-   # dailysports
-    .dailysports.net
+# disney.demdex.net
+.disney.demdex.net
 
-   # datarova (@test)
-    .datarova.com
+# diyibanzhu
+.diyibanzhu.me
 
-   # deadline
-    .deadline.com
+# dnb
+.dnb.com
 
-   # deepmind
-    # alphafold
-    .alphafoldserver.com
+# donacionesley21440.cl
+.donacionesley21440.cl
 
-   # dexscreener
-    .dexscreener.com
+# dpsk12.org
+.dpsk12.org
 
-   # dfas.mil
-    .dfas.mil
-    .mypay.dfas.mil
+# dropout
+.dropout.tv
 
-   # diamondbackonline
-    .diamondbackonline.com
+# e
+# eastasiaforum
+.eastasiaforum.org
 
-   # directenergy
-    .directenergy.com
+# ecosia.org
+.ecosia.org
 
-   # dirtrab.cl
-    .dirtrab.cl
+# echostar
+.echostar
 
-   # disneyplus
-    # .bam.nr-data.net
-    # .cdn.registerdisney.go.com
-    # .d9.flashtalking.com
-    # .dssott.com.akamaized.net
-    # .js-agent.newrelic.com
-    # .search-api-disney.bamgrid.com
-    # .starwave.com
+# ecologyandsociety
+.ecologyandsociety.org
 
-   # disney.demdex.net
-    .disney.demdex.net
+# edwardjones
+.edwardjones.com
 
-   # diyibanzhu
-    .diyibanzhu.me
+# elementor
+.elementor.cloud
+.elementor.com
 
-   # dnb
-    .dnb.com
+# elitebabes
+.afcdn.net
+# .elitebabes.com
+.exdynsrv.com
+.hwcdn.net
 
-   # donacionesley21440.cl
-    .donacionesley21440.cl
+# elmbrook.org (@!cn)
+.cdn.pendo.io
+.onrealm.org
+.pay.acst.com
 
-   # dpsk12.org
-    .dpsk12.org
+# emol
+.emol.com
 
-   # dropout
-    .dropout.tv
+# endoo
+.ebook.endao.co
 
-  # e
-   # eastasiaforum
-    .eastasiaforum.org
+# enterprise
+.enterprise.com
 
-   # ecosia.org
-    .ecosia.org
+# epicgames
+.cdn2.unrealengine.com
+.components.unrealengine.com
+.graphql.unrealengine.com
+.media.graphassets.com
+.static-assets-prod.unrealengine.com
+.tracking.unrealengine.com
 
-   # echostar
-    .echostar
+# equator-network.org
+.equator-network.org
 
-   # ecologyandsociety
-    .ecologyandsociety.org
+# equifax
+.equifax.com
 
-   # edwardjones
-    .edwardjones.com
+# eslite
+.eslite.com
 
-   # elementor
-    .elementor.cloud
-    .elementor.com
+# etsy
+.etsy.com
 
-   # elitebabes
-    .afcdn.net
-    # .elitebabes.com
-    .exdynsrv.com
-    .hwcdn.net
+# etherfair
+.etherfair.org
 
-   # elmbrook.org (@!cn)
-    .cdn.pendo.io
-    .onrealm.org
-    .pay.acst.com
+# ethereumpow
+.ethereumpow.org
 
-   # emol
-    .emol.com
+# ethermine
+.ethermine.org
 
-   # engadget
-    .engadget.com
+# ethwscan
+.ethwscan.com
 
-   # enterprise
-    .enterprise.com
+# etoro
+.etoro.com
 
-   # epicgames
-    .cdn2.unrealengine.com
-    .components.unrealengine.com
-    .graphql.unrealengine.com
-    .media.graphassets.com
-    .static-assets-prod.unrealengine.com
-    .tracking.unrealengine.com
+# experian
+.experian.com
 
-   # equator-network.org
-    .equator-network.org
+# express-scripts
+.express-scripts.com
+.militaryrx.express-scripts.com
 
-   # equifax
-    .equifax.com
+# express.co.uk
+.express.co.uk
 
-   # eslite
-    .eslite.com
+.cdn.images.express.co.uk
+.premium.express.co.uk
+.secure.insightexpressai.com
 
-   # etsy
-    .etsy.com
+# expressvpn
+.expressvpn.com
 
-   # etherfair
-    .etherfair.org
+# f
+# f2pool
+.f2pool.com
 
-   # ethereumpow
-    .ethereumpow.org
+# facebook (@!cn)
+.graph.facebook.com
+.m.facebook.com
+.star.c10r.facebook.com
 
-   # ethermine
-    .ethermine.org
+# faithlife
+.faithlife.com
+.logos.com
+.logoscdn.com
 
-   # etherscan
-    .etherscan.io
+# fakejournal
+.fakejournal.org
 
-   # ethwscan
-    .ethwscan.com
+# farmers
+.farmers.com
 
-   # etoro
-    .etoro.com
+# fastbackgroundcheck
+.fastbackgroundcheck.com
 
-   # experian
-    .experian.com
+# fastly
+# AS54113 - Fastly, Inc.
 
-   # express-scripts
-    .express-scripts.com
-    .militaryrx.express-scripts.com
+# fastpeoplesearch
+.fastpeoplesearch.com
 
-   # express.co.uk
-    .express.co.uk
+# fboxtv
+.fboxtv.com
 
-    .cdn.images.express.co.uk
-    .premium.express.co.uk
-    .secure.insightexpressai.com
+# featurebase
+.21st.featurebase.app
+.featurebase.app
 
-   # expressvpn
-    .expressvpn.com
+# feiyu-tech (@!cn)
+.feiyu-tech.com
 
-  # f
-   # f2pool
-    .f2pool.com
+# fidelitasvirtual (@!cn)
+.fidelitasvirtual.org
 
-   # facebook (@!cn)
-    .graph.facebook.com
-    .m.facebook.com
-    .star.c10r.facebook.com
+# figshare
+.figshare.com
 
-   # faithlife
-    .faithlife.com
-    .logos.com
-    .logoscdn.com
+# findladders
+.findladders.com
 
-   # fakejournal
-    .fakejournal.org
+# finet
+.finet.hk
 
-   # farmers
-    .farmers.com
+# firebase
+# .firebase-settings.crashlytics.com
 
-   # fastbackgroundcheck
-    .fastbackgroundcheck.com
+# fiverr
+.fiverr.com
+.fiverrcdn.com
 
-   # fastly
-    # AS54113 - Fastly, Inc.
+# flixtor (@!cn)
+.flixtor.nu
+.flixtor.se
+.flixtor.st
 
-   # fastpeoplesearch
-    .fastpeoplesearch.com
+# flowith
+.flowith.featurebase.app
+.flowith.io
+.flowith.net
 
-   # fboxtv
-    .fboxtv.com
+# fmovies (@!cn)
+.fmovies.co
+.jwpcdn.com
+.jwpltx.com
+.netusa.xyz
+.netusa.xyz
 
-   # featurebase
-    .21st.featurebase.app
-    .featurebase.app
+.astream-5-1.voxzer.org
+.prd.jwpltx.com
+.ssl.p.jwpcdn.com
+.voxzer.org
+.ww4.fmovies.co
 
-   # feiyu-tech (@!cn)
-    .feiyu-tech.com
+# footystats
+.footystats.org
 
-   # fidelitasvirtual (@!cn)
-    .fidelitasvirtual.org
+.cdn.footystats.org
 
-   # figshare
-    .figshare.com
+# forc.mx
+.forc.mx
 
-   # findladders
-    .findladders.com
+# foresters
+.foresters.com
 
-   # finet
-    .finet.hk
+# fosshub
+.download.fosshub.com
 
-   # firebase
-    .firebase-settings.crashlytics.com
+# fotor
+.fotor.com
 
-   # fiverr
-    .fiverr.com
-    .fiverrcdn.com
+# four.meme
+.four.meme
 
-   # flixtor (@!cn)
-    .flixtor.nu
-    .flixtor.se
-    .flixtor.st
+# freedesktop.timedate1
+.org.freedesktop.timedate1
 
-   # flowith
-    .flowith.featurebase.app
-    .flowith.io
-    .flowith.net
+.org.freedesktop.timedate1
 
-   # fmovies (@!cn)
-    .fmovies.co
-    .jwpcdn.com
-    .jwpltx.com
-    .netusa.xyz
-    .netusa.xyz
+# freemacsoft.net
+.freemacsoft.net
 
-    .astream-5-1.voxzer.org
-    .prd.jwpltx.com
-    .ssl.p.jwpcdn.com
-    .voxzer.org
-    .ww4.fmovies.co
+# frontlineeducation
+.frontlineeducation.com
 
-   # footystats
-    .footystats.org
+# fubon
+.fbs.com.tw
 
-    .cdn.footystats.org
+# fullcompass
+.fullcompass.com
 
-   # forc.mx
-    .forc.mx
+# fuxin.tv
+.api.fuxunapi.com
 
-   # foresters
-    .foresters.com
+# g
+# gammaplatform
+.cm-supply-web.gammaplatform.com
 
-   # fosshub
-    .download.fosshub.com
+# gamma.app
+.gamma.app
 
-   # fotor
-    .fotor.com
+# genius (@test)
+.genius.com
+.live.primis.tech
+.primis.tech
 
-   # four.meme
-    .four.meme
+# getbutton
+.getbutton.io
 
-   # freedesktop.timedate1
-    .org.freedesktop.timedate1
+# getcomics.info
+.getcomics.info
 
-    .org.freedesktop.timedate1
+# getcourse.ru
+.fs-thb01.getcourse.ru
+.fs-thb02.getcourse.ru
+.fs-thb03.getcourse.ru
+.fs01.getcourse.ru
+.fs02.getcourse.ru
+.fs06.getcourse.ru
+.fs07.getcourse.ru
+.fs10.getcourse.ru
+.fs12.getcourse.ru
+.fs14.getcourse.ru
+.fs15.getcourse.ru
+.fs16.getcourse.ru
+.fs17.getcourse.ru
+.gcfs04.getcourse.ru
 
-   # freemacsoft.net
-    .freemacsoft.net
+# getliner
+.getliner.com
 
-   # frontlineeducation
-    .frontlineeducation.com
+# ghostlifestyle
+.ghostlifestyle.com
 
-   # fubon
-    .fbs.com.tw
+# giantfreakinrobot
+.giantfreakinrobot.com
 
-   # fullcompass
-    .fullcompass.com
+# github
+# AS36459 - GitHub, Inc.
 
-   # fuxin.tv
-    .api.fuxunapi.com
+# . .github
+# .gist.github.com
+# .raw.githubusercontent.com
+# .rawgithub.com
 
-  # g
-   # gammaplatform
-    .cm-supply-web.gammaplatform.com
+# gmjd1.org
+.gmjd1.org
 
-   # gamma.app
-    .gamma.app
+# go.cr
+.atv.hacienda.go.cr
 
-   # genius (@test)
-    .genius.com
-    .live.primis.tech
-    .primis.tech
+# gob.cl
+.gob.cl
+.donacionesley21440.gob.cl
+# .dt.gob.cl
+# .ine.gob.cl
 
-   # getbutton
-    .getbutton.io
+# goddessdelivers
+.goddessdelivers.com
 
-   # getcomics.info
-    .getcomics.info
+# gomovie.sx
+.gomovie.sx
 
-   # getcourse.ru
-    .fs-thb01.getcourse.ru
-    .fs-thb02.getcourse.ru
-    .fs-thb03.getcourse.ru
-    .fs01.getcourse.ru
-    .fs02.getcourse.ru
-    .fs06.getcourse.ru
-    .fs07.getcourse.ru
-    .fs10.getcourse.ru
-    .fs12.getcourse.ru
-    .fs14.getcourse.ru
-    .fs15.getcourse.ru
-    .fs16.getcourse.ru
-    .fs17.getcourse.ru
-    .gcfs04.getcourse.ru
+# google_3 (@!cn)
+# gstatic.com
+# .www.gstatic.com
 
-   # getliner
-    .getliner.com
+# google-analytics (@!cn)
+# .google-analytics.com
+# .www.google-analytics.com
 
-   # ghostlifestyle
-    .ghostlifestyle.com
+# googletagmanager.com (@!cn)
+# .googletagmanager.com
+# .www.googletagmanager.com
 
-   # giantfreakinrobot
-    .giantfreakinrobot.com
+# # googleadservices.com
+# .googleadservices.com
 
-   # github
-    # AS36459 - GitHub, Inc.
+# googleapis.com
+# .fonts.googleapis.com
 
-    # . .github
-    # .gist.github.com
-    # .raw.githubusercontent.com
-    # .rawgithub.com
+# google2 (@!cn)
+# under global mode, dl.google.com redirects to https://google.com/chrome
+# under rule mode, dl.google.com redirects to a 404 page
+# .dl.google.com
 
-   # gmjd1.org
-    .gmjd1.org
+# google_1
+# google store
+# .store.google.com
 
-   # go.cr
-    .atv.hacienda.go.cr
+# google pay
+# .pay.google.com
+# .notifications.googleapis.com
+# .families.google.com
 
-   # gob.cl
-    .gob.cl
-    # .donacionesley21440.gob.cl
-    # .dt.gob.cl
-    # .ine.gob.cl
+# Others, google
+# .265.com
+# .about.google
+# .accounts.google.com
+# .agoogleaday.com
+# .ai.google
+# .alt1-mtalk.google.com
+# .alt2-mtalk.google.com
+# .alt3-mtalk.google.com
+# .alt4-mtalk.google.com
+# .alt5-mtalk.google.com
+# .alt6-mtalk.google.com
+# .app-measurement.net
+# .blog.google
+# .capitalg.com
+# .chromeexperiments.com
+# .chromestatus.com
+# .com.google
+# .crashlytics.com
+# .creativelab5.com
+# .crisisresponse.google
+# .design.google
+# .dns.google
+# .domains.google
+# .environment.google
+# .getmdl.io
+# .google.ac
+# .google.af
+# .google.com.nf
+# .google.eu
+# .google.gp
+# .google.hk
+# .google.it.ao
+# .google.mx
+# .google.tk
+# .google.us
+# .googleartproject.com
+# .googlechinawebmaster.com
+# .googlegroups.com
+# .googlehosted.com
+# .googleideas.com
+# .googleinsidesearch.com
+# .googlelabs.com
+# .googlemashups.com
+# .googlescholar.com
+# .googlesile.com
+# .googleweblight.com
+# .googlezip.net
+# .groups.google.cn
+# .grow.google
+# .gstatic.cn
+# .gwtproject.org
+# .imasdk.googleapis.com
+# .lers.google
+# .maps.google.com
+# .mtalk.google.com
+# .nic.google
+# .opensource.google
+# .partnerad.l.google.com
+# .pride.google
+# .safety.google
+# .shattered.io
+# .ssl-google-analytics.l.google.com
+# .ssl.gstatic.com
+# .stories.google
+# .sustainability.google
+# .telephony.goog
+# .waveprotocol.org
 
-   # goddessdelivers
-    .goddessdelivers.com
+# .youtubei.googleapis.com
 
-   # gomovie.sx
-    .gomovie.sx
+# google_0
+# Others, google
+# .c.android.clients.google.com
+# .cache.pack.google.com
+# .clickserve.dartsearch.net
+# .clientservices.googleapis.com
+# .dl.google.com
+# .dl.l.google.com
+# .fonts.googleapis.com
+# .fonts.gstatic.com
+# .googleapis.cn
+# .gtm.oasisfeng.com
+# .safebrowsing-cache.google.com
+# .safebrowsing.googleapis.com
+# .settings.crashlytics.com
+# .toolbarqueries.google.com
+# .tools.google.com
+# .tools.l.google.com
+# .update.googleapis.com
+# .www-google-analytics.l.google.com
+# .www-googletagmanager.l.google.com
+# .gstatic.com
+# .dl.google.com
+# .mtalk.google.com
 
-   # google_4(@!cn)
-    # close at (2026-12-31)
+# gotquestions.org
+.gotquestions.org
 
-    # All .and domains
-    # and (TLD application withdrawn by Google)
+# gov
+# ca.gov
+.dmv.ca.gov
+.sa.dmv.ca.gov
 
-    # All .chrome domains
-    # . .chrome
+# cookcountyclerkil.gov
+.cookcountyclerkil.gov
 
-    # All .dclk domains
-    # . .dclk
+# defense.gov
+.defense.gov
 
-    # All .gbiz domains
-    # . .gbiz
+# ed.gov
+.eric.ed.gov
 
-    # All .gle domains
-    # . .gle
+# maine.gov
+.maine.gov
 
-    # All .gmail domains
-    # . .gmail
+# nasa.gov
+.spaceplace.nasa.gov
 
-    # All .goo domains
-    # . .goo
+# nationsreportcard.gov
+.nationsreportcard.gov
 
-    # All .goog domains
-    # . .goog
+# nces.ed.gov
+.nces.ed.gov
 
-    # All .google domains
-    # . .google
+# nh.gov
+.nh.gov
 
-    # All .guge domains
-    # . .guge
+# mo.gov
+.dese.mo.gov
+.mo.gov
 
-    # All .hangout domains
-    # . .hangout
+# sandiego.gov
+.sandiego.gov
 
-    # All .nexus domains
-    # . .nexus
+# studentaid.gov
+.studentaid.gov
 
-    # All .谷歌 domains
-    # . .xn--flw351e
+# uspto.gov
+.tmsearch.uspto.gov
 
-    # All .グーグル domains
-    # . .xn--qcka1pmc
+# wisconsindot.gov
+.wisconsindot.gov
 
-   # google_3 (@!cn)
-    # gstatic.com
-    .www.gstatic.com
+# war.gov
+.war.gov
 
-    # google-analytics.com (@!cn)
-    .google-analytics.com
-    .www.google-analytics.com
+# gov.co
+.gov.co
 
-    # googletagmanager.com (@!cn)
-    .googletagmanager.com
-    .www.googletagmanager.com
+# gov.in
+.gov.in
 
-    # # googleadservices.com
-    # .googleadservices.com
+# gov.ph
+.edoc.ipophil.gov.ph
+.gov.ph
 
-    # googleapis.com
-    .fonts.googleapis.com
+# gov.sg
+.gov.sg
 
-   # google2 (@!cn)
-    # under global mode, dl.google.com redirects to https://google.com/chrome
-    # under rule mode, dl.google.com redirects to a 404 page
-    # .dl.google.com
+# gov.tw
+.gov.tw
 
-   # google_1
-    # google store
-    # .store.google.com
+# gov.uk
+.gov.uk
 
-    # google pay
-    # .pay.google.com
-    # .notifications.googleapis.com
-    # .families.google.com
+# gov.vn
+.evisa.gov.vn
 
-    # Others, google
-    # .265.com
-    # .about.google
-    # .accounts.google.com
-    # .agoogleaday.com
-    # .ai.google
-    # .alt1-mtalk.google.com
-    # .alt2-mtalk.google.com
-    # .alt3-mtalk.google.com
-    # .alt4-mtalk.google.com
-    # .alt5-mtalk.google.com
-    # .alt6-mtalk.google.com
-    # .alt7-mtalk.google.com
-    # .alt8-mtalk.google.com
-    # .app-measurement.net
-    # .blog.google
-    # .capitalg.com
-    # .chromeexperiments.com
-    # .chromestatus.com
-    # .com.google
-    # .crashlytics.com
-    # .creativelab5.com
-    # .crisisresponse.google
-    # .design.google
-    # .dns.google
-    # .domains.google
-    # .environment.google
-    # .getmdl.io
-    # .google.ac
-    # .google.af
-    # .google.com.nf
-    # .google.eu
-    # .google.gp
-    # .google.hk
-    # .google.it.ao
-    # .google.mx
-    # .google.tk
-    # .google.us
-    # .googleartproject.com
-    # .googlechinawebmaster.com
-    # .googlegroups.com
-    # .googlehosted.com
-    # .googleideas.com
-    # .googleinsidesearch.com
-    # .googlelabs.com
-    # .googlemashups.com
-    # .googlescholar.com
-    # .googlesile.com
-    # .googleweblight.com
-    # .googlezip.net
-    # .groups.google.cn
-    # .grow.google
-    # .gstatic.cn
-    # .gwtproject.org
-    # .imasdk.googleapis.com
-    # .lers.google
-    # .maps.google.com
-    # .mtalk.google.com
-    # .nic.google
-    # .opensource.google
-    # .partnerad.l.google.com
-    # .pride.google
-    # .safety.google
-    # .shattered.io
-    # .ssl-google-analytics.l.google.com
-    # .ssl.gstatic.com
-    # .stories.google
-    # .sustainability.google
-    # .telephony.goog
-    # .waveprotocol.org
+# gptstore.ai
+.gptstore.ai
 
-    # .youtubei.googleapis.com
+# ground.news (!cn)
+.ground.news
 
-   # google_0
-    # Others, google
-    # .c.android.clients.google.com
-    # .cache.pack.google.com
-    # .clickserve.dartsearch.net
-    # .clientservices.googleapis.com
-    # .dl.google.com
-    # .dl.l.google.com
-    # .fonts.googleapis.com
-    # .fonts.gstatic.com
-    # .googleapis.cn
-    # .gtm.oasisfeng.com
-    # .safebrowsing-cache.google.com
-    # .safebrowsing.googleapis.com
-    # .settings.crashlytics.com
-    # .toolbarqueries.google.com
-    # .tools.google.com
-    # .tools.l.google.com
-    # .update.googleapis.com
-    # .www-google-analytics.l.google.com
-    # .www-googletagmanager.l.google.com
-    # .gstatic.com
-    # .dl.google.com
-    # .mtalk.google.com
+# groupme (@!cn)
+.groupme.com
 
-   # gotquestions.org
-    .gotquestions.org
+# gtk.pw
+.gtk.pw
 
-   # gov
-    # ca.gov
-    .dmv.ca.gov
-    .sa.dmv.ca.gov
+# guildwars
+.guildwars.com
+.guildwars2.com
 
-    # cookcountyclerkil.gov
-    .cookcountyclerkil.gov
+# gumroad
+.gumroad.com
 
-    # defense.gov
-    .defense.gov
+# h
+# happyaddons
+.happyaddons.com
 
-    # ed.gov
-    .eric.ed.gov
+# hashrate
+.hashrate.to
 
-    # maine.gov
-    .maine.gov
+# hbomax (@!cn)
+.prd.api.max.com
+.warnermediacdn.com
 
-    # nasa.gov
-    .spaceplace.nasa.gov
+# healthline
+.healthline.com
 
-    # nationsreportcard.gov
-    .nationsreportcard.gov
+# headfi (@!cn)
+.head-fi.org
 
-    # nces.ed.gov
-    .nces.ed.gov
+# helloandroid
+.helloandroid.com
 
-    # nh.gov
-    .nh.gov
+# hermes
+.hermes.com
 
-    # mo.gov
-    .dese.mo.gov
-    .mo.gov
+# heygen
+.heygen.com
 
-    # sandiego.gov
-    .sandiego.gov
+.cdn.heygen.com
+.app.heygen.com
+.api2.heygen.com
 
-    # studentaid.gov
-    .studentaid.gov
+# hhdcb3office
+.hhdcb3office.org
 
-    # uspto.gov
-    .tmsearch.uspto.gov
+# higgsfield
+.higgsfield.ai
 
-    # wisconsindot.gov
-    .wisconsindot.gov
+# hindustantimes
+.hindustantimes.com
 
-    # war.gov
-    .war.gov
+# hiveos
+.hiveon.com
+.hiveos.farm
 
-   # gov.co
-    .gov.co
+# homegoods
+.homegoods.com
 
-   # gov.in
-    .gov.in
+# homer.sii.cl (@!cn)
+.homer.sii.cl
 
-   # gov.ph
-    .edoc.ipophil.gov.ph
-    .gov.ph
+# honeytoon
+.honeytoon.com
 
-   # gov.sg
-    .gov.sg
+# hostinger
+.hostinger.com
+.hpanel.hostinger.com
+.hostinger.com.hk
 
-   # gov.tw
-    .gov.tw
+# hotjar
+.hotjar.com
 
-   # gov.uk
-    .gov.uk
+# howtogeek
+.howtogeek.com
 
-   # gptstore.ai
-    .gptstore.ai
+# huangguo
+.huangguo.com
 
-   # ground.news (!cn)
-    .ground.news
+# huaren
+.huaren.us
 
-   # groupme (@!cn)
-    .groupme.com
+# hubspot
+.hubspot.com
 
-   # gtk.pw
-    .gtk.pw
+# humana
+.humana.com
 
-   # gumroad
-    .gumroad.com
+# humanamilitary
+.humanamilitary.com
 
-  # h
-   # happyaddons
-    .happyaddons.com
+# huraWatch
+.hurawatch.at
+.hurawatch.cc
 
-   # hashrate
-    .hashrate.to
+# hymnal.net
+.hymnal.net
 
-   # hbomax (@!cn)
-    .h264.io
-    .prd.api.max.com
-    .warnermediacdn.com
+# hyperionherbs
+.hyperionherbs.com
 
-   # healthline
-    .healthline.com
+# i
+# icy-veins (@!cn)
+.icy-veins.com
 
-   # headfi (@!cn)
-    .head-fi.org
+# id.me
+.id.me
 
-   # helloandroid
-    .helloandroid.com
+# ideogram.ai
+.ideogram.ai
 
-   # hermes
-    .hermes.com
+# ign
+.ignimgs.com
 
-   # heygen
-    .heygen.com
+.assets1.ignimgs.com
+.assets-prd.ignimgs.com
+.kraken.ignimgs.com
 
-    .cdn.heygen.com
-    .app.heygen.com
-    .api2.heygen.com
+# il
+# e-vrit.co.il
+.e-vrit.co.il
 
-   # hhdcb3office
-    .hhdcb3office.org
+# indeed
+.t.indeed.com
+.secure.indeed.com
+.pxl.indeed.com
+.kimoyo.indeed.com
+.c03.s3.indeed.com
+.autocomplete.indeed.com
 
-   # higgsfield
-    .higgsfield.ai
+.indeed.com
 
-   # hindustantimes
-    .hindustantimes.com
+# indexa.cl
+.indexa.cl
 
-   # hiveos
-    .hiveon.com
-    .hiveos.farm
+# indexexchange
+.indexexchange.com
 
-   # homegoods
-    .homegoods.com
+# indiatimes
+.indiatimes.com
 
-   # homer.sii.cl (@!cn)
-    .homer.sii.cl
+# indiatoday.in
+.indiatoday.in
 
-   # honeytoon
-    .honeytoon.com
+# intermixonline
+.intermixonline.com
 
-   # hongxingyunmovie.vip (@!cn)
-    .hongxingyunmovie.vip
+# invideo.io
+.invideo.io
 
-   # hostinger
-    .hostinger.com
-    .hpanel.hostinger.com
-    .hostinger.com.hk
+# ipdeep
+.ipdeep.com
 
-   # hotjar
-    .hotjar.com
+# irishgenealogy
+.irishgenealogy.ie
 
-   # hotstar.com (@!cn)
-    .hotstar.com
+# iscooterglobal.co.uk
+.iscooterglobal.co.uk
 
-   # howtogeek
-    .howtogeek.com
+# iscooterglobal
+.iscooterglobal.com
 
-   # huaren
-    .huaren.us
+# istockphoto
+.istockphoto.com
 
-   # hubspot
-    .hubspot.com
+# itesonline
+.itesonline.com
 
-   # humana
-    .humana.com
+# itv
+.itv.com
 
-   # humanamilitary
-    .humanamilitary.com
+.app.10ft.itv.com
+.assets.fe.itv.com
+.cscript-cdn-irl.cassiecloud.com
+.http-inputs-itv.splunkcloud.com
+.tom.itv.com
 
-   # huraWatch
-    .hurawatch.at
-    .hurawatch.cc
+# ivpn.net
+.ivpn.net
 
-   # hymnal.net
-    .hymnal.net
+# iyf
+.pipecdn.vip
 
-   # hyperionherbs
-    .hyperionherbs.com
+# j
+# jobsdb @test
+.hk.jobsdb.com
 
-  # i
-   # icy-veins (@!cn)
-    .icy-veins.com
+# jordandistrict.org
+.jordandistrict.org
+.employment.jordandistrict.org
 
-   # id.me
-    .id.me
+# jotform
+.form.jotform.com
+.formjotform.com
 
-   # ideogram.ai
-    .ideogram.ai
+# jupas (@!cn)
+.jupas.com.hk
+.jupas.edu.hk
 
-   # ign
-    .ign.com
-    .ignimgs.com
+# justanswer
+.justanswer.com
 
-    .assets1.ignimgs.com
-    .assets-prd.ignimgs.com
-    .kraken.ignimgs.com
+# k
+# k12jobspot
+.k12jobspot.com
 
-   # il
-    # e-vrit.co.il
-    .e-vrit.co.il
+# kagyuoffice
+.kagyuoffice.org
+.kagyuoffice.org.tw
 
-   # indeed
-    .t.indeed.com
-    .secure.indeed.com
-    .pxl.indeed.com
-    .kimoyo.indeed.com
-    .c03.s3.indeed.com
-    .autocomplete.indeed.com
+# kaido
+.kaido.to
 
-    .indeed.com
+# kalshi
+.kalshi.com
 
-   # indexa.cl
-    .indexa.cl
+# kapwing (@!cn)
+.kapwing.com
 
-   # indexexchange
-    .indexexchange.com
+.cdn-useast1.kapwing.com
 
-   # indiatimes
-    .indiatimes.com
+# kaze.ai
+.kaze.ai
 
-   # indiatoday.in
-    .indiatoday.in
+# keatinggroup
+.keatinggroup.com
 
-   # interactivebrokers.com.hk
-    .interactivebrokers.com.hk
+# keeper (@test)
+.keeper.ai
 
-   # intermixonline
-    .intermixonline.com
+# keepsolid
+.keepsolid.com
+.sentry.keepsolid.com
 
-   # intuit
-    .intuit.com
+# klingai (@!cn)
+.klingai.com
 
-   # invideo.io
-    .invideo.io
+# kevinwilsonconnection.org
+.kevinwilsonconnection.org
 
-   # ipdeep
-    .ipdeep.com
+# kickasstorrents.to
+.kickasstorrents.to
+.thekickasstorrents.to
 
-   # ipinfo
-    .ipinfo.io
+# ko-fi
+.ko-fi.com
 
-   # irishgenealogy
-    .irishgenealogy.ie
+# koinly.io
+.koinly.io
 
-   # iscooterglobal.co.uk
-    .iscooterglobal.co.uk
+# ktar
+.ktar.com
 
-   # iscooterglobal
-    .iscooterglobal.com
+# l
+# lamborghiniwashington
+.lamborghiniwashington.com
 
-   # istockphoto
-    .istockphoto.com
+# larrainvial
+.larrainvial.com
 
-   # itesonline
-    .itesonline.com
+# latestly (@!cn)
+.latestly.com
 
-   # itv
-    .itv.com
+# launchdarkly (@!cn)
+.launchdarkly.com
 
-    .app.10ft.itv.com
-    .assets.fe.itv.com
-    .cscript-cdn-irl.cassiecloud.com
-    .http-inputs-itv.splunkcloud.com
-    .tom.itv.com
+# league of legends (@!cn)
+.wegamex.com.hk
 
-   # ivpn.net
-    .ivpn.net
+# legkierody.ru
+.legkierody.ru
 
-   # iyf
-    .pipecdn.vip
+# lendingtree
+.lendingtree.com
 
-  # j
-   # jkforum.net (@!cn)
-    # keep until: 2025-09-01
+# leonardo ai
+.Leonardo.ai
 
-    # .jkforum.net
-    # .mymypic.net
-    # .mymyads.net
-    # .mymyuc.net
+# letsvpn.world
+.letsvpn.world
 
-   # jordandistrict.org
-    .jordandistrict.org
-    .employment.jordandistrict.org
+# libbyapp
+.ic.od-cdn.com
+.ntc.api.overdrive.com
+.thunder.api.overdrive.com
+.thunder.cdn.overdrive.com
 
-   # jotform (@!cn)
-    # keep until: 2025-09-01
+.libbyapp.com
 
-    # .jotform.com
+# liberty.edu
+.liberty.edu
 
-   # jupas (@!cn)
-    .jupas.com.hk
-    .jupas.edu.hk
+# libkey
+.libkey.io
 
-   # justanswer
-    .justanswer.com
+# lido
+.lido.fi
 
-  # k
-   # k12jobspot
-    .k12jobspot.com
+.blog.lido.fi
+.matomo.lido.fi
 
-   # kagyuoffice
-    .kagyuoffice.org
-    .kagyuoffice.org.tw
+# lifemission.church
+.lifemission.church
 
-   # kaido
-    .kaido.to
+# line
+# .line-scdn.net
+.tlanyan.me
 
-   # kalshi
-    .kalshi.com
+# linkedin
+.lnkd.demdex.net
+.static.licdn.com
 
-   # kapwing (@!cn)
-    # .amplitude.com
-    .kapwing.com
+# linktr
+.linktr.ee
 
-    .cdn-useast1.kapwing.com
+.website.linktr.ee
+.assets.production.linktr.ee
+.ingress.linktr.ee
 
-   # kaze.ai
-    .kaze.ai
+# liquidweb
+.liquidweb.com
 
-   # keatinggroup
-    .keatinggroup.com
+# lnks.gd
+.lnks.gd
 
-   # keeper (@test)
-    .keeper.ai
+# lofsolar
+.lofsolar.com
 
-   # keepsolid
-    .keepsolid.com
-    .sentry.keepsolid.com
+# logisteed-america
+.logisteed-america.com
 
-   # klingai (@!cn)
-    .klingai.com
+# lookah
+.lookah.com
 
-   # kevinwilsonconnection.org
-    .kevinwilsonconnection.org
+# loom (@test)
+.loom.com
 
-   # kickasstorrents.to
-    .kickasstorrents.to
-    .thekickasstorrents.to
+# lovart
+.flowith.io
+# .lovart.ai # included in the main file
 
-   # ko-fi
-    .ko-fi.com
+# lowclassic
+.lowclassic.com
 
-   # koinly.io
-    .koinly.io
+# luckybrand (@!cn)
+.luckybrand.com
 
-   # ktar
-    .ktar.com
+# luxor.tech
+.luxor.tech
 
-  # l
-   # lamborghiniwashington
-    .lamborghiniwashington.com
+# m
+# magic
+.wizards.com
+.mtgarena.com
 
-   # larrainvial
-    .larrainvial.com
+# makedreamwebsite
+.makedreamwebsite.com
+.makedreamwebsite.gumroad.com
 
-   # latestly (@!cn)
-    .latestly.com
+# makeuseof
+.makeuseof.com
+.makeuseofimages.com
 
-   # launchdarkly (@!cn)
-    .launchdarkly.com
+# masslive
+.masslive.com
 
-   # league of legends (@!cn)
-    .wegamex.com.hk
+# matrix.one
+.matrix.one
 
-   # legkierody.ru
-    .legkierody.ru
+# matrixpcg
+.matrixpcg.com
 
-   # lendingtree
-    .lendingtree.com
+# mbusa
+.mbusa.com
 
-   # leonardo ai
-    .Leonardo.ai
+# mpcautofill.com
+.cdn.mpcautofill.com
+.img.mpcautofill.com
+.mpcautofill.com
 
-   # letsvpn.world
-    .letsvpn.world
+# memberpress
+  # url: memberpress.com
 
-   # libbyapp
-    .ic.od-cdn.com
-    .ntc.api.overdrive.com
-    .thunder.api.overdrive.com
-    .thunder.cdn.overdrive.com
+.memberpress.com
 
-    .libbyapp.com
+# meshy
+.meshy.ai
 
-   # liberty.edu
-    .liberty.edu
+# metacareers
+.metacareers.com
 
-   # libgen.rs
-    .libgen.rs
+# mgmplus
+.assets.epix.com
+.mgmplus.com
 
-   # libkey
-    .libkey.io
+# mgstage
+.mgstage.com
 
-   # lido
-    .lido.fi
+# microsoft
+# microsoft 365
+.clipchamp.com
 
-    .blog.lido.fi
-    .matomo.lido.fi
+# mintmobile
+.mintmobile.com
 
-   # lifemission.church
-    .lifemission.church
+# mil
+# aaro.mil
+.aaro.mil
 
-   # line
-    .line-apps.com
-    # .line-scdn.net
-    .tlanyan.me
-    .naver.jp
+# mnews
+.mnews.tw
 
-   # linkedin
-    .lnkd.demdex.net
-    .static.licdn.com
+# mojim
+.mojim.com
 
-   # linktr
-    .linktr.ee
+# moltbook
+.moltbook.com
 
-    .website.linktr.ee
-    .assets.production.linktr.ee
-    .ingress.linktr.ee
+# monarch
+.app.monarch.com
+.monarch.com
+.monarchmoney.com
 
-   # liquidweb
-    .liquidweb.com
+# monica.im
+.monica.im
 
-   # lnks.gd
-    .lnks.gd
+# moonpay
+.moonpay.com
+.otel-collector.moonpaycloud.com
+.moonpay.onelink.me
 
-   # lofsolar
-    .lofsolar.com
+# motion.dev
+.motion.dev
 
-   # logisteed-america
-    .logisteed-america.com
+# moxfield
+.assets.moxfield.net
+.moxfield.com
 
-   # lookah
-    .lookah.com
+# mpfill
+.mpfill.com
 
-   # loom (@test)
-    .loom.com
+# mpcfill (@test)
+.mpcfill.com
 
-   # lovart
-    .flowith.io
-    # .lovart.ai # included in the main file
+# msn
+# msn rules originates from this yaml file
+# .news.hk.msn.com
+# .news.msn.com.tw
 
-   # lowclassic
-    .lowclassic.com
+# mtgsalvation @test
+.mtgsalvation.com
 
-   # luckybrand (@!cn)
-    .luckybrand.com
+# mujeresconpoder (@!cn)
+.acceso.mujeresconpoder.com
 
-   # luxor.tech
-    .luxor.tech
+# mullvad
+.mullvad.net
 
-  # m
-   # magic
-    .wizards.com
-    .mtgarena.com
+# mwcbarcelona
+.register.mwcbarcelona.com
 
-   # makedreamwebsite
-    .makedreamwebsite.com
-    .makedreamwebsite.gumroad.com
+# mycustomsoftware
+.mycustomsoftware.com
 
-   # makeuseof
-    .makeuseof.com
-    .makeuseofimages.com
+# myindigocard
+.myindigocard.com
+.myfinanceservice.com
 
-   # manus
-    .manus.im
-    .manuscdn.com
+.indigo.myfinanceservice.com
 
-   # matrix.one
-    .matrix.one
+# mymainecertification
+.mymainecertification.com
 
-   # matrixpcg
-    .matrixpcg.com
+# n
+# nanopool
+.nanopool.org
 
-   # mbusa
-    .mbusa.com
+# napster
+.napster.com
 
-   # mpcautofill.com
-    .cdn.mpcautofill.com
-    .img.mpcautofill.com
-    .mpcautofill.com
+# nationalpublicdata
+.nationalpublicdata.com
 
-   # memberpress
-     # url: memberpress.com
+# navyfederal
+.navyfederal.org
 
-    .memberpress.com
+.analytics.navyfederal.org
+.dm-assets.navyfederal.org
+.liveengage.navyfederal.org
+.navyfederalcu.tt.omtrdc.net
 
-   # meshy
-    .meshy.ai
+# ne
+# ma.ne
+.hu.ma.ne
 
-   # metacareers
-    .metacareers.com
+# nelnet
+.secure.nelnet.com
+.extsvc.nelnet.net
+.contentmma.guides.nelnet.com
+.auth.nelnet.com
+.nelnet.net
+.nelnet.com
 
-   # mgmplus
-    .assets.epix.com
-    .mgmplus.com
+# netflix
+# . Argo*
 
-   # mgstage
-    .mgstage.com
+# . .dualstack.apiproxy-
+# . .dualstack.ichnaea-web-
+# .netflixdnstest0.com
 
-   # microsoft
-    # (close at 2026-12-31)
-    # All .microsoft domains
-    # . .microsoft
+# newcannabisventures
+.newcannabisventures.com
 
-    # All .hotmail domains
-    # . .hotmail
+# news18
+.news18.com
 
-    # All .office domains
-    # . .office
+# news9live (@!cn)
+.news9live.com
 
-    # All .skype domains
-    # . .skype
+# nexusmods
+.data.nexusmods.com
+.images.nexusmods.com
+.pw.nexusmods.com
+.staticdelivery.nexusmods.com
+.staticstats.nexusmods.com
+.unleash-edge.nexusmods.com
 
-    # All .windows domains
-    # . .windows
+# nicusa
+.nicusa.com
 
-    # microsoft 365
-    .clipchamp.com
+# nolej.io
+.nolej.io
 
-    # Others, outlook, teams (@!cn)
-    # .cdn.office.net
-    # .mp.microsoft.com
-    # .presence.teams.live.com
-    # .teams.events.data.microsoft.com
-    # .teams.live.com
-    # .teams.microsoft.com
+# northwest
+.onlinebanking.northwest.bank
 
-    # windows initial setup download
-    .tlu.dl.delivery.mp.microsoft.com
+# note
+.note.com
 
-    # AS8075 - Microsoft Corporation
+# noviosfalabella (deprecated)
+.noviosfalabella.com
 
-    # . .onedrive
-    # .aadrm.com
-    # .acompli.com
-    # .acompli.net
-    # .assets-yammer.com
-    # .azurerms.com
-    # .edgesuite.net
-    # .lync.com
-    # .mobile.pipe.aria.microsoft.com
-    # .msappproxy.net
-    # .msauthimages.net
-    # .msftauthimages.net
-    # .msftconnecttest.com
-    # .msftidentity.com
-    # .msidentity.com
-    # .mstea.ms
-    # .oaspapps.com
-    # .odc.officeapps.live.com
-    # .officeppe.net
-    # .outlookmobile.com
-    # .phonefactor.net
-    # .photos.live.com
-    # .skyapi.live.net
-    # .skydrive.wns.windows.com
-    # .skypeforbusiness.com
-    # .spoprod-a.akamaihd.net
-    # .sway-extensions.com
-    # .uservoice.com
-    # .vortex.data.microsoft.com
-    # .windows-ppe.net
-    # .wunderlist.com
-    # .yammerusercontent.com
+# nr-data.net
+.bam-cell.nr-data.net
 
-    # .images-eds-ssl.xboxlive.com
-    # .storeedgefd.dsx.mp.microsoft.com
+.bam-cell.nr-data.net
 
-   # mintmobile
-    .mintmobile.com
+# ntbus.com.tw
+.ntbus.com.tw
 
-   # mil
-    # aaro.mil
-    .aaro.mil
+# o
+# obv (@!cn)
+.obv.io
+.vapor-obv.io
 
-   # mnews
-    .mnews.tw
+# oculus
+.developer.oculus.com
+.graph.oculus.com
+.oculus.fbthirdpartypixel.com
 
-   # mojim
-    .mojim.com
+# ok-john
+.ok-john.us
 
-   # moltbook
-    .moltbook.com
+# okcoin
+.okcoin.com
 
-   # monarch
-    .app.monarch.com
-    .monarch.com
-    .monarchmoney.com
+.static.okcoin.com
 
-   # monica.im
-    .monica.im
+# okcupid
+.okcupid.com
 
-   # moonpay
-    .moonpay.com
-    .otel-collector.moonpaycloud.com
-    .moonpay.onelink.me
+# okx
+.static.okx.com
 
-   # motion.dev
-    .motion.dev
+# oldmapsonline.org (@!cn)
+.oldmapsonline.org
 
-   # moxfield
-    .assets.moxfield.net
-    .moxfield.com
+# olx.co.id
+.olx.co.id
 
-   # mpfill
-    .mpfill.com
+# omny.fm
+.omny.fm
 
-   # mpcfill (@test)
-    .mpcfill.com
+# ondo
+.ondo.finance
 
-   # msn
-    # msn rules originates from this yaml file
-    # .news.hk.msn.com
-    # .news.msn.com.tw
+# onedrive
+# onedrive rules originates from this yaml file
+# .blob.core.windows.net
+# .storage.msn.com
+# .oneclient.sfx.ms
 
-   # mujeresconpoder (@!cn)
-    .acceso.mujeresconpoder.com
+# onehome
+.onehome.com
 
-   # mullvad
-    .mullvad.net
+# onenetglobal
+.onenetglobal.com
 
-   # mwcbarcelona
-    .register.mwcbarcelona.com
+# onetag-sys
+.onetag-sys.com
 
-   # mycustomsoftware
-    .mycustomsoftware.com
+# onlineaccount.net
+.onlineaccount.net
 
-   # myindigocard
-    .myindigocard.com
-    .myfinanceservice.com
+# openai
+.tcr9i.chat.openai.com
 
-    .indigo.myfinanceservice.com
+# openheart.hk (test)
+.openheart.hk
 
-   # mymainecertification
-    .mymainecertification.com
+# openinventionnetwork
+.openinventionnetwork.com
 
-  # n
-   # nanopool
-    .nanopool.org
+# optimizely
+.optimizely.com
 
-   # napster
-    .napster.com
+.a125375509.cdn.optimizely.com
+.cdn.optimizely.com
+.cdn3.optimizely.com
+.logx.optimizely.com
 
-   # nationalpublicdata
-    .nationalpublicdata.com
+# osd.mil
+.osd.mil
+.milconnect.dmdc.osd.mil
 
-   # navyfederal
-    .navyfederal.org
+# ottcst
+.ottcast.net
+.ottcst.com
 
-    .analytics.navyfederal.org
-    .dm-assets.navyfederal.org
-    .liveengage.navyfederal.org
-    .navyfederalcu.tt.omtrdc.net
+.line.ottcst.com
 
-   # ne
-    # ma.ne
-    .hu.ma.ne
+# otto.nl
+.otto.nl
 
-   # nelnet
-    .secure.nelnet.com
-    .extsvc.nelnet.net
-    .contentmma.guides.nelnet.com
-    .auth.nelnet.com
-    .nelnet.net
-    .nelnet.com
+# outlookindia
+.outlookindia.com
 
-   # netflix
-    # . Argo*
+# p
+# pancakeswap.finance
+.pancakeswap.finance
 
-    # . .dualstack.apiproxy-
-    # . .dualstack.ichnaea-web-
-    # .netflixdnstest0.com
+.aptos.pancakeswap.finance
+.assets.pancakeswap.finance
+.nodes.pancakeswap.info
+.pancake-trading-fee-rebate-api.pancakeswap.com
+.strapi-cms.pancakeswap.ai
 
-   # newcannabisventures
-    .newcannabisventures.com
+# pandora
+.pandora.net
 
-   # news18
-    .news18.com
+# paramount plus (@!cn)
+# .pplusstatic.com
 
-   # news9live (@!cn)
-    .news9live.com
+.cws.conviva.com
+.js.appboycdn.com
+.paramountplus.qflm.net
+.polyfill-fastly.io
 
-   # nexusmods
-    .data.nexusmods.com
-    .images.nexusmods.com
-    .pw.nexusmods.com
-    .staticdelivery.nexusmods.com
-    .staticstats.nexusmods.com
-    .unleash-edge.nexusmods.com
+# patreon
+.c15.patreon.com
+.c5.patreon.com
 
-   # nicusa
-    .nicusa.com
+# paxos
+.paxos.com
 
-   # nolej.io
-    .nolej.io
+# pay1040
+.pay1040.com
 
-   # northwest
-    .onlinebanking.northwest.bank
+# paycom
+.paycom.com
 
-   # note
-    .note.com
+# paycomonline.net
+.paycomonline.net
 
-   # notepad++
-    .notepad-plus-plus.org
+# payusatax
+.payusatax.com
 
-   # noviosfalabella (deprecated)
-    .noviosfalabella.com
+# pbskids.org
+.pbskids.org
 
-   # nr-data.net
-    .bam-cell.nr-data.net
+# pcfactory
+.pcfactory.cl
+.pcfactoryusa.com
 
-    .bam-cell.nr-data.net
+# pcgamesn
+.pcgamesn.com
 
-   # ntbus.com.tw
-    .ntbus.com.tw
+# pephop.ai
+.pephop.ai
 
-  # o
-   # obv (@!cn)
-    .obv.io
-    .vapor-obv.io
+# personality.co
+.personality.co
 
-   # oculus
-    .developer.oculus.com
-    .graph.oculus.com
-    .oculus.fbthirdpartypixel.com
+# pexels
+.pexels.com
 
-   # okcoin
-    .okcoin.com
+# philippineairlines
+.philippineairlines.com
 
-    .static.okcoin.com
+.philippineairlinesprod.api.useinsider.com
+.zn6euonij6xwfajg5-philippineairlines.site
 
-   # okcupid
-    .okcupid.com
+# philo
+.philo.com
 
-   # okx
-    .okx.com
+# piclumen
+.piclumen.com
 
-    .static.okx.com
+# picsart
+.picsart.com
 
-   # oldmapsonline.org (@!cn)
-    .oldmapsonline.org
+# pipecdn.vip
+.pipecdn.vip
 
-   # olx.co.id
-    .olx.co.id
+# pixeldrain
+.pixeldrain.com
 
-   # omny.fm
-    .omny.fm
+# pizzint (@test)
+.pizzint.watch
 
-   # ondo
-    .ondo.finance
+# placer
+.analytics.placer.ai
+.placer.ai
 
-   # onedrive
-    # onedrive rules originates from this yaml file
-    # .blob.core.windows.net
-    # .storage.msn.com
-    # .oneclient.sfx.ms
+# pluto tv
+.plutostatic.tv
 
-   # onehome
-    .onehome.com
+# pmpmanage
+.pmpmanage.com
+.pmprollc.com
 
-   # onenetglobal
-    .onenetglobal.com
+# podbean
+.podbean.com
 
-   # onetag-sys
-    .onetag-sys.com
+# pokemon
+.nianticlabs.com
+.pokemongo.com
 
-   # onlineaccount.net
-    .onlineaccount.net
+# pokerstarsVR
+.backtrace.io
+.luckyvr.net
+.pokerstars.com
+.pokerstars.net
+.pokerstrategy.com
 
-   # onlyfans
-    .onlyfans.com
+.api-01.luckyvr.net
+.events.backtrace.io
 
-   # openai
-    .tcr9i.chat.openai.com
+# pool.space
+.pool.space
 
-   # openart.ai
-    .openart.ai
+# pottersschool.org
+.pottersschool.org
 
-   # openheart.hk (test)
-    .openheart.hk
+# powerpackelements
+.powerpackelements.com
 
-   # openinventionnetwork
-    .openinventionnetwork.com
+# pprune
+.pprune.org
 
-   # opensea
-    .opensea.io
+# previred
+.previred.com
 
-   # optimizely
-    .optimizely.com
+# printables
+.printables.com
 
-    .a125375509.cdn.optimizely.com
-    .cdn.optimizely.com
-    .cdn3.optimizely.com
-    .logx.optimizely.com
+# printmailsystems (deprecated)
+.printmailsystems.com
 
-   # osd.mil
-    .osd.mil
-    .milconnect.dmdc.osd.mil
+# prittsfuneralhome
+.prittsfuneralhome.com
 
-   # ottcst
-    .ottcast.net
-    .ottcst.com
+# promeai.pro (@!cn)
+.promeai.pro
 
-    .line.ottcst.com
+# prompthero
+.prompthero.com
 
-   # otto.nl
-    .otto.nl
+# proofcentral
+.proofcentral.com
 
-   # outlookindia
-    .outlookindia.com
+# proshkola
+.proshkola18.ru
 
-  # p
-   # pancakeswap.finance
-    .pancakeswap.finance
+# proxyium
+.proxyium.com
 
-    .aptos.pancakeswap.finance
-    .assets.pancakeswap.finance
-    .nodes.pancakeswap.info
-    .pancake-trading-fee-rebate-api.pancakeswap.com
-    .strapi-cms.pancakeswap.ai
+# psi.org
+.psi.org
 
-   # pandora
-    .pandora.net
+# q
+# qbittorrent.org
+.qbittorrent.org
 
-   # paramount plus (@!cn)
-    # .pplusstatic.com
+# qiangwaikan
+.qiangwaikan.com
 
-    .cbsi.live.ott.irdeto.com
-    .cws.conviva.com
-    .js.appboycdn.com
-    .paramountplus.qflm.net
-    .polyfill-fastly.io
+# qodeinteractive
+.qodeinteractive.com
+.qodethemes.com
 
-   # patreon
-    .c15.patreon.com
-    .c5.patreon.com
+# qsi
+.qsishenzhen.org
 
-   # paxos
-    .paxos.com
+# quantfury
+.quantfury.com
+.trdngbcknd.com
 
-   # pay1040
-    .pay1040.com
+# quantummetric
+.quantummetric.com
 
-   # paycom
-    .paycom.com
+.cdn.quantummetric.com
+.ingest.quantummetric.com
+.rl.quantummetric.com
 
-   # paycomonline.net
-    .paycomonline.net
+# r
+# rask.ai
+.rask.ai
 
-   # payusatax
-    .payusatax.com
+.dev.visualwebsiteoptimizer.com
 
-   # pbskids.org
-    .pbskids.org
+# rbfcu
+.rbfcu.org
 
-   # pcgamesn
-    .pcgamesn.com
+# rblbank
+.rblbank.com
 
-   # pephop.ai
-    .pephop.ai
+# rcrwireless
+.rcrwireless.com
 
-   # personality.co
-    .personality.co
+# reelshort
+.reelshort.com
 
-   # pexels
-    .pexels.com
+# recaptcha
+# .recaptcha.net
 
-   # philippineairlines
-    .philippineairlines.com
+# remove.bg
+.remove.bg
 
-    .philippineairlinesprod.api.useinsider.com
-    .zn6euonij6xwfajg5-philippineairlines.site
+# rexresearch1
+.rexresearch1.com
 
-   # philo
-    .philo.com
+# rfi
+.rfi.fr
 
-   # piclumen
-    .piclumen.com
+# rm
+.Ib.assessor.rm.com
 
-   # picsart
-    .picsart.com
+# roboflow
+.roboflow.com
 
-   # pipecdn.vip
-    .pipecdn.vip
+# runescape
+.cdn.runescape.com
+.play.runescape.com
 
-   # pixeldrain
-    .pixeldrain.com
+# rustylake
+.rustylake.com
 
-   # pizzint (@test)
-    .pizzint.watch
+.blog.rustylake.com
 
-   # placer
-    .analytics.placer.ai
-    .placer.ai
+# s
+# s-onetag
+.s-onetag.com
 
-   # pluto tv
-    .plutostatic.tv
+# sakana
+.sakana.ai
 
-   # pmpmanage
-    .pmpmanage.com
-    .pmprollc.com
+# salesforce
+.trailhead.salesforce.com
 
-   # podbean
-    .podbean.com
+# sandbox.game
+.sandbox.game
 
-   # pokemon
-    .nianticlabs.com
-    .pokemongo.com
+# sandyliang.info
+.sandyliang.info
 
-   # pokerstarsVR
-    .backtrace.io
-    .luckyvr.net
-    .pokerstars.com
-    .pokerstars.net
-    .pokerstrategy.com
+# satelles
+.satelles.com
 
-    .api-01.luckyvr.net
-    .events.backtrace.io
+# scdmvonline
+.scdmvonline.com
 
-   # pool.space
-    .pool.space
+# schema
+.schema.org
 
-   # pottersschool.org
-    .pottersschool.org
+# schoology
+.schoology.com
 
-   # powerpackelements
-    .powerpackelements.com
+# screenrant
+.screenrant.com
 
-   # previred
-    .previred.com
+# scribd
+.scribd.com
+.scribdassets.com
 
-   # printables
-    .printables.com
+.wa.scribd.com
 
-   # printmailsystems (deprecated)
-    .printmailsystems.com
+# scryfall
+.scryfall.com
 
-   # promeai.pro (@!cn)
-    .promeai.pro
+# sedl.org
+.sedl.org
 
-   # prompthero
-    .prompthero.com
+# seoab.io
+.seoab.io
 
-   # proofcentral
-    .proofcentral.com
+# sdge
+.sdge.com
 
-   # proshkola
-    .proshkola18.ru
+# shadowfly
+.shadowfly.org
 
-   # proxyium
-    .proxyium.com
+# shadowrocket
+.shadowrocket.id
 
-   # psi.org
-    .psi.org
+# shaneco
+.shaneco.com
 
-  # q
-   # qbittorrent.org
-    .qbittorrent.org
+# sharepoint
+# .blog.pathtosharepoint.com
+# .pathtosharepoint.com
+# .skqsi-my.sharepoint.com
 
-   # qiangwaikan
-    .qiangwaikan.com
+# shodan.io
+.shodan.io
 
-   # qodeinteractive
-    .qodeinteractive.com
-    .qodethemes.com
+# shutterstock
+.shutterstock.com
 
-   # qsi
-    .qsishenzhen.org
+# siena.edu
+.siena.edu
 
-   # quantfury
-    .quantfury.com
-    .trdngbcknd.com
-    .appsflyersdk.com
+# simplemining
+.simplemining.net
 
-   # quantummetric
-    .quantummetric.com
+# skype
+# .twskype.com
+# .skype.com
 
-    .cdn.quantummetric.com
-    .ingest.quantummetric.com
-    .rl.quantummetric.com
+# smartdnsproxy
+.smartdnsproxy.com
 
-  # r
-   # rask.ai
-    .rask.ai
+# smartiptv.dnsco.xyz
+.more-itv.com
+.more-itv.net
+.smartiptv.dnsco.xyz
 
-    .dev.visualwebsiteoptimizer.com
+# sms-activate
+.sms-activate.org
 
-   # raspberrypi.org
-    .raspberrypi.org
-    .raspbian.org
+# socdm.
+.tg.socdm.com
 
-   # rbfcu
-    .rbfcu.org
+# social-viral
+.social-viral.com
 
-   # rblbank
-    .rblbank.com
+# socratic.org
+.socratic.org
 
-   # rcrwireless
-    .rcrwireless.com
+# songkick
+.songkick.com
 
-   # reelshort
-    .reelshort.com
+# sono
+.sono.com
 
-   # recaptcha
-    .recaptcha.net
+# soundraw
+.soundraw-storage.com
 
-   # remove.bg
-    .remove.bg
+# soutong.men
+.soutong.men
 
-   # rexresearch1
-    .rexresearch1.com
+# special-ops.org
+.special-ops.org
 
-   # rm
-    .Ib.assessor.rm.com
+# spectrum
+.spectrum.net
 
-   # roblox
-    .roblox.com
+# spicychat.ai
+.spicychat.ai
 
-   # roboflow
-    .roboflow.com
+# spot.im
+.spot.im
 
-   # runescape
-    .cdn.runescape.com
-    .play.runescape.com
+.static-cdn.spot.im
+.publisher-assets.spot.im
+.event-stream.spot.im
 
-   # rustylake
-    .rustylake.com
+# spotify
+.withspotify.com
 
-    .blog.rustylake.com
+# squarespace (@!cn)
+.squarespace.com
 
-  # s
-   # s-onetag
-    .s-onetag.com
+# standwithjensen
+.standwithjensen.com
 
-   # sakana
-    .sakana.ai
+# starford
+.starford.com
+.ford.com
 
-   # salesforce
-    .trailhead.salesforce.com
+.smetrics.ford.com
+.mtagateway.forddirectservices.com
+.ford.tt.omtrdc.net
+.ford.demdex.net
+.fdccpaadaptor.forddirectservices.com
+.api.pd01e.gcp.ford.com
 
-   # sandbox.game
-    .sandbox.game
+# starz
+.starz.com
 
-   # sandyliang.info
-    .sandyliang.info
+.auth.starz.com
+.playdata.starz.com
 
-   # satelles
-    .satelles.com
+# stocktwits
+.stocktwits.com
 
-   # scdmvonline
-    .scdmvonline.com
+# stremio
+.api.strem.io
+.blog.stremio.com
+.metahub.space
+.strem.fun
+.strem.io
+.stremio.com
+.stremio.net
 
-   # schema
-    .schema.org
+# studentclearinghouse.org
+.studentclearinghouse.org
 
-   # screenrant
-    .screenrant.com
+# sugarfreemom
+.sugarfreemom.com
 
-   # scribd
-    .scribd.com
-    .scribdassets.com
+# sundayguardianlive
+.sundayguardianlive.com
 
-    .wa.scribd.com
+# suno (@test)
+.suno.com
+.suno.ai
 
-   # sedl.org
-    .sedl.org
+# supabase (@test)
+.supabase.com
 
-   # seoab.io
-    .seoab.io
+# surfshark
+.surfshark.com
 
-   # sdge
-    .sdge.com
+# svc.ms
+# .centralus1.mediap.svc.ms
 
-   # shadowfly
-    .shadowfly.org
+# svvoice
+.svvoice.com
 
-   # shaneco
-    .shaneco.com
+# swarovski
+.swarovski.com
 
-   # sharepoint
-    # .blog.pathtosharepoint.com
-    # .pathtosharepoint.com
-    # .skqsi-my.sharepoint.com
+# synchronybank
+.synchronybank.com
 
-   # shodan.io
-    .shodan.io
+# t
+# tabbitbrowser
+# .tabbit-ai.com
+.tabbitbrowser.com
 
-   # shutterstock
-    .shutterstock.com
+# taiwanobsessed.com
+.taiwanobsessed.com
 
-   # siena.edu
-    .siena.edu
+# teachers-teachers
+.teachers-teachers.com
 
-   # simplemining
-    .simplemining.net
+# teacherspayteachers.com
+.teacherspayteachers.com
 
-   # skype
-    # .twskype.com
-    # .skype.com
+# teacherstestprep
+.teacherstestprep.com
 
-   # smartdnsproxy
-    .smartdnsproxy.com
+# teamredminer
+.teamredminer.com
 
-   # smartiptv.dnsco.xyz
-    .more-itv.com
-    .more-itv.net
-    .smartiptv.dnsco.xyz
+# techbang.com
+.techbang.com
 
-   # sms-activate
-    .sms-activate.org
+# techcrunch
+# . .techcrunch
+# .techcrunch.com
 
-   # socdm.
-    .tg.socdm.com
+# tel.meet
+.tel.meet
 
-   # social-viral
-    .social-viral.com
+# telegram
+# . .telegram
+# .updates.tdesktop.com
 
-   # socratic.org
-    .socratic.org
+# teleseer
+.teleseer.com
 
-   # songkick
-    .songkick.com
+# temu
+.kwcdn.com
+.temu.com
 
-   # sono
-    .sono.com
+# tenor
+.media.tenor.com
 
-   # soundraw
-    .soundraw-storage.com
+# terafab
+.terafab.ai
 
-   # soutong.men
-    .soutong.men
+# texstyle
+.texstyle.dk
 
-   # special-ops.org
-    .special-ops.org
+# theartofeducation.edu (@!cn)
+.theartofeducation.edu
 
-   # spectrum
-    .spectrum.net
+# thedesk
+.thedesk.net
 
-   # spicychat.ai
-    .spicychat.ai
+# thechinaproject
+.thechinaproject.com
 
-   # spot.im
-    .spot.im
+# thechosen.tv
+.api.frontrow.cc
+.fastly.frontrowcdn.com
+.thechosen.tv
+.frontrowbiuzef.dataplane.rudderstack.com
 
-    .static-cdn.spot.im
-    .publisher-assets.spot.im
-    .event-stream.spot.im
+# thedroidguy
+.thedroidguy.com
 
-   # spotify
-    .withspotify.com
+# thegreatcourses
+.thegreatcourses.com
 
-   # squarespace (@!cn)
-    .squarespace.com
+# thenaf
+.thenaf.net
 
-   # starford
-    .starford.com
-    .ford.com
+# thepennyhoarder
+.thepennyhoarder.com
 
-    .smetrics.ford.com
-    .mtagateway.forddirectservices.com
-    .ford.tt.omtrdc.net
-    .ford.demdex.net
-    .fdccpaadaptor.forddirectservices.com
-    .api.pd01e.gcp.ford.com
+# theplusaddons
+.theplusaddons.com
 
-   # starz
-    .starz.com
+# therow
+.therow.com
 
-    .auth.starz.com
-    .playdata.starz.com
+# thesaurus
+.thesaurus.com
 
-   # stocktwits
-    .stocktwits.com
+# theseedsnetwork
+.theseedsnetwork.com
 
-   # stremio
-    .api.strem.io
-    .blog.stremio.com
-    .metahub.space
-    .strem.fun
-    .strem.io
-    .stremio.com
-    .stremio.net
+# thetatoken.org
+.thetatoken.org
 
-   # studentclearinghouse.org
-    .studentclearinghouse.org
+# thetradedesk
+.thetradedesk.com
 
-   # sugarfreemom
-    .sugarfreemom.com
+.pages.thetradedesk.com
 
-   # sundayguardianlive
-    .sundayguardianlive.com
+# thingiverse.com (@!cn)
+.thingiverse.com
 
-   # suno (@test)
-    .suno.com
-    .suno.ai
+# thirdiron
+.thirdiron.com
 
-   # supabase (@test)
-    .supabase.com
+# threatconnect
+.threatconnect.com
 
-   # surfshark
-    .surfshark.com
+.gonow.threatconnect.com
 
-   # svc.ms
-    # .centralus1.mediap.svc.ms
+# threatcrowd.org
+.threatcrowd.org
 
-   # svvoice
-    .svvoice.com
+# tianlawoffice
+.tianlawoffice.com
 
-   # swarovski
-    .swarovski.com
+# tibet office
+.officeoftibet.com
+.tibetoffice.ch
+.tibetoffice.eu
+.tibetoffice.org
+.tibetoffice.com.au
 
-   # synchronybank
-    .synchronybank.com
+# tiktok (@!cn)
+.appsflyer.com
+.bytegecko-i18n.com
+.ipstatp.com
+.pitaya-clientai.com
+.sgpstatp.com
+.snapkit.com
 
-  # t
-   # tabbitbrowser
-    # .tabbit-ai.com
-    .tabbitbrowser.com
+# (@!cn)
+# . -att.com
+# . -tiktokcdn-com
+# .app-analytics-services-att.com
+# .app-analytics-services.com
+.starling.tiktokv.eu
+.tokopediax.com
 
-   # taiwanobsessed.com
-    .taiwanobsessed.com
+# . TikTok*
 
-   # teachers-teachers
-    .teachers-teachers.com
+# tiktokglobalshop
+.tiktokglobalshop.com
 
-   # teacherspayteachers.com
-    .teacherspayteachers.com
+# tlsfingerprint
+.tlsfingerprint.io
 
-   # teacherstestprep
-    .teacherstestprep.com
+.client.tlsfingerprint.io
+.tlsfingerprint.iocode.jquery.com
+.tlsfingerprint.iomaxcdn.bootstrapcdn.com
 
-   # teamredminer
-    .teamredminer.com
+# t-mobile
+.t-mobile.com
 
-   # techbang.com
-    .techbang.com
+.tmobile.tt.omtrdc.net
 
-   # techcrunch
-    # . .techcrunch
-    # .techcrunch.com
+# todoist
+.todoist.com
+.todoist.b-cdn.net
 
-   # tel.meet
-    .tel.meet
+.my.cdn.tokyo-hot.com
 
-   # telegram
-    # . .telegram
-    # .updates.tdesktop.com
+# tonkeeper
+.ton.app
+.tonkeeper.com
 
-   # teleseer
-    .teleseer.com
+# tonwhales
+.tonwhales.com
 
-   # temu
-    .kwcdn.com
-    .temu.com
+# tonyrobbins (@!cn)
+.tonyrobbins.com
 
-   # tenor
-    .tenor.com
+# tools.keycdn
+.tools.keycdn.com
 
-    .media.tenor.com
+# tradestockfund
+.tradestockfund.com
 
-   # terafab
-    .terafab.ai
+# trainingpeaks
+.trainingpeaks.com
 
-   # texstyle
-    .texstyle.dk
+.assets.trainingpeaks.com
+.tp-front-end.trainingpeaks.com
+.tpapi.trainingpeaks.com
+.wpassets.trainingpeaks.com
 
-   # theartofeducation.edu (@!cn)
-    .theartofeducation.edu
+# transbank.cl
+.transbank.cl
 
-   # thedesk
-    .thedesk.net
+# transcend.io
+.cdn.transcend.io
+.sync.transcend.io
 
-   # thechinaproject
-    .thechinaproject.com
+# transcendt
+.transcendt.com
 
-   # thechosen.tv
-    .api.frontrow.cc
-    .fastly.frontrowcdn.com
-    .thechosen.tv
-    .frontrowbiuzef.dataplane.rudderstack.com
+# travelerdoor
+.travelerdoor.com
 
-   # thedroidguy
-    .thedroidguy.com
+# travistidwell
+.travistidwell.com
 
-   # thegreatcourses
-    .thegreatcourses.com
+# trimirror
+.trimirror.com
 
-   # thenaf
-    .thenaf.net
+# tron.network
+.developers.tron.network
 
-   # thepennyhoarder
-    .thepennyhoarder.com
+# tunein
+# .tunein.com
 
-   # theplusaddons
-    .theplusaddons.com
+# .api.tunein.com
+# .cdn-cms.tunein.com
+# .cdn-web.tunein.com
+# .event.platform.tunein.com
+# .gotie.tunein.com
+# .reports.tunein.com
 
-   # therow
-    .therow.com
+# turkish123
+.turkish123.website
 
-   # thesaurus
-    .thesaurus.com
+# turner
+.s.cdn.turner.com
 
-   # theseedsnetwork
-    .theseedsnetwork.com
+# tuya
+.tuya.com
+.tuyain.com
 
-   # thetatoken.org
-    .thetatoken.org
+# tvlicensing.co.uk
+.tvlicensing.co.uk
 
-   # thetradedesk
-    .thetradedesk.com
+# tw
+# fbs.com.tw
+.fbs.com.tw
 
-    .pages.thetradedesk.com
+# tw.tomonews.ne
+.tw.tomonews.net
 
-   # thingiverse.com (@!cn)
-    .thingiverse.com
+# twiggstudios
+.twiggstudios.com
 
-   # thirdiron
-    .thirdiron.com
+# twitonmsn
+.twitonmsn.com
 
-   # threads
-    .threads.net
+# twstalker
+.w.twstalker.com
 
-   # threatconnect
-    .threatconnect.com
+# tymebank.co.za
+.tymebank.co.za
+.tymedigital.co.za
 
-    .gonow.threatconnect.com
+# u
+# uaf
+.uaf.cl
 
-   # threatcrowd.org
-    .threatcrowd.org
+# ultramobile (@!cn)
+.ultramobile.com
 
-   # tianlawoffice
-    .tianlawoffice.com
+# undress.cc
+.undress.cc
 
-   # tibet office
-    .officeoftibet.com
-    .tibetoffice.ch
-    .tibetoffice.eu
-    .tibetoffice.org
-    .tibetoffice.com.au
+# undressai.tools
+.undressai.tools
 
-   # tidal
-    .tidal.com
+# unir.net
+.unir.net
 
-   # tiktok (@!cn)
-    .appsflyer.com
-    .bytegecko-i18n.com
-    .ipstatp.com
-    .pitaya-clientai.com
-    .sgpstatp.com
-    .snapkit.com
+# unitedbmw
+.unitedbmw.com
 
-    # (@!cn)
-    # . -att.com
-    # . -tiktokcdn-com
-    .app-analytics-services-att.com
-    .app-analytics-services.com
-    .starling.tiktokv.eu
-    .tiktokcdn-eu.com
-    .tokopediax.com
+# updraftplus
+.updraftplus.com
 
-    # . TikTok*
+# us
+# ma
+.ma.us
 
-   # tiktokglobalshop
-    .tiktokglobalshop.com
+# userbenchmark
+.userbenchmark.com
 
-   # tlsfingerprint
-    .tlsfingerprint.io
+# usphonebook
+.usphonebook.com
 
-    .client.tlsfingerprint.io
-    .tlsfingerprint.iocode.jquery.com
-    .tlsfingerprint.iomaxcdn.bootstrapcdn.com
+# usvisascheduling (@test)
+.usvisascheduling.com
 
-   # t-mobile
-    .t-mobile.com
+# utorrent
+.utorrent.com
 
-    .tmobile.tt.omtrdc.net
+# uwf
+.uwf.edu
 
-   # todoist
-    .todoist.com
-    .todoist.b-cdn.net
+# v
+# vantagemarkets
+.vantagemarkets.com
 
-   # tokyo-hot
-    .tokyo-hot.com
+# vapezoo
+.vapezoo.com
 
-    .my.cdn.tokyo-hot.com
+# veed.io
+.veed.io
 
-   # tonkeeper
-    .ton.app
-    .tonkeeper.com
+# veritaspress
+.veritaspress.com
 
-   # tonwhales
-    .tonwhales.com
+# verygoodtour.com
+.verygoodtour.com
 
-   # tonyrobbins (@!cn)
-    .tonyrobbins.com
+# viabtc
+.viabtc.com
 
-   # tools.keycdn
-    .tools.keycdn.com
+# vidiq
+.vidiq.com
 
-   # tradestockfund
-    .tradestockfund.com
+# vimeo
+.vimeo.tv
 
-   # trainingpeaks
-    .trainingpeaks.com
+# visaguide.world
+.visaguide.world
 
-    .assets.trainingpeaks.com
-    .tp-front-end.trainingpeaks.com
-    .tpapi.trainingpeaks.com
-    .wpassets.trainingpeaks.com
+# visitmexico
+.visitmexico.com
 
-   # transbank.cl
-    .transbank.cl
+# vista
+.vista.com
 
-   # transcend.io
-    .cdn.transcend.io
-    .sync.transcend.io
+# vitalchek
+.vitalchek.com
 
-   # transcendt
-    .transcendt.com
+# vitalsource
+.vitalsource.com
 
-   # travelerdoor
-    .travelerdoor.com
+# volumio
+.volumio.com
 
-   # travistidwell
-    .travistidwell.com
+# w
+# wakenbakery
+.wakenbakery.net
 
-   # trimirror
-    .trimirror.com
+# wallmama
+.wallmama.com
 
-   # tron.network
-    .developers.tron.network
+# warframe
+.warframestat.us
+.warframe.com
+.warframe-foundry.app
 
-   # trustwallet
-    .trustwallet.com
+# washoecountylibrary.us
+.washoecountylibrary.us
 
-   # tunein
-    # .tunein.com
+# waterstones.com (@!cn)
+.dwin1.com
+.waterstones.co.uk
+.waterstones.com
 
-    # .api.tunein.com
-    # .cdn-cms.tunein.com
-    # .cdn-web.tunein.com
-    # .event.platform.tunein.com
-    # .gotie.tunein.com
-    # .reports.tunein.com
+# wconcept
+.wconcept.co.kr
 
-   # turkish123
-    .turkish123.website
+# wd.bible
+.endao.app
+.sentry.yetell.net
+.wd.bible
 
-   # turner
-    .s.cdn.turner.com
+# webassign
+.webassign.com
 
-   # tuya
-    .tuya.com
-    .tuyain.com
+# webassign.net
+.webassign.net
 
-   # tvlicensing.co.uk
-    .tvlicensing.co.uk
+# weebly
+.weebly.com
 
-   # tw
-    # fbs.com.tw
-    .fbs.com.tw
+# wenxuecity
+.wenxuecity.com
 
-   # tw.tomonews.ne
-    .tw.tomonews.net
+# wes.org
+.applications.wes.org
 
-   # twiggstudios
-    .twiggstudios.com
+# westernalliancebancorporation
+.westernalliancebancorporation.com
 
-   # twitonmsn
-    .twitonmsn.com
+# whalestonpool
+.whalestonpool.com
 
-   # twstalker
-    .w.twstalker.com
+# whatsapp
+# . .whatsapp
 
-   # tymebank.co.za
-    .tymebank.co.za
-    .tymedigital.co.za
+# whosampled
+.whosampled.com
 
-  # u
-   # uaf
-    .uaf.cl
+# winscp.net
+.cdn.winscp.net
 
-   # ultramobile (@!cn)
-    .ultramobile.com
+# wisconsinregisteredagent.net
+.wisconsinregisteredagent.net
 
-   # undress.cc
-    .undress.cc
+# workos
+.workos.com
 
-   # undressai.tools
-    .undressai.tools
+# workspace(@!cn)
+.workspace.com
 
-   # unir.net
-    .unir.net
+# worldcat
+.worldcat.org
 
-   # unitedbmw
-    .unitedbmw.com
+# world-monitor (@test)
+.world-monitor.com
 
-   # updraftplus
-    .updraftplus.com
+# worldcat.org
+.worldcat.org
 
-   # us
-    # ma
-    .ma.us
+# worldmonitor (@test)
+.worldmonitor.app
 
-   # userbenchmark
-    .userbenchmark.com
+# worldwidephotowalk
+.worldwidephotowalk.com
 
-   # usvisascheduling (@test)
-    .usvisascheduling.com
+# wowhead(@!cn)
+.wowhead.com
 
-   # utorrent
-    .utorrent.com
+# wsimg
+.img1.wsimg.com
+.isteam.wsimg.com
 
-   # uwf
-    .uwf.edu
+# x
+# xbox
+.xboxab.net
+.xboxservice.com
 
-  # v
-   # v2fly.org
-    .v2fly.org
+# xhpro
+.xhpro.live
 
-   # vantagemarkets
-    .vantagemarkets.com
+# xiaoyakankan
+.xiaoyakankan.com
 
-   # vapezoo
-    .vapezoo.com
+# xiranjayzhao
+.xiranjayzhao.com
 
-   # veed.io
-    .veed.io
+# y
+# yandex
+.yandex.disk
 
-   # veritaspress
-    .veritaspress.com
+.disk.yandex.ru
+.frontend.vh.yandex.ru
 
-   # verygoodtour.com
-    .verygoodtour.com
+# yahoo
+# .blogs.yahoo.co.jp
+# .buy.yahoo.com.tw
+# .duckduckgo-owned-server.yahoo.net
+# .hk.knowledge.yahoo.com
+# .hk.myblog.yahoo.com
+# .hk.news.yahoo.com
+# .hk.rd.yahoo.com
+# .hk.search.yahoo.com
+# .hk.video.news.yahoo.com
+# .hk.yahoo.com
+# .meme.yahoo.com
+# .news.yahoo.com
+# .page.bid.yahoo.com
+# .pulse.yahoo.com
+# .search.yahoo.co.jp
+# .search.yahoo.com
+# .tw.answers.yahoo.com
+# .tw.bid.yahoo.com
+# .tw.knowledge.yahoo.com
+# .tw.mall.yahoo.com
+# .tw.mobi.yahoo.com
+# .tw.money.yahoo.com
+# .tw.myblog.yahoo.com
+# .tw.news.yahoo.com
+# .tw.yahoo.com
+# .upcoming.yahoo.com
+# .video.yahoo.com
 
-   # viabtc
-    .viabtc.com
+# ybtour.co.kr
+.ybtour.co.kr
 
-   # vidiq
-    .vidiq.com
+# yeggi (@!cn)
+.yeggi.com
 
-   # vimeo
-    .vimeo.tv
+# youversion
+.youversion.com
+.youversionapi.com
 
-   # visaguide.world
-    .visaguide.world
+# youtube
+# .studio.youtube.com
 
-   # visitmexico
-    .visitmexico.com
+# .yt3.ggpht.com
+# .yt3.ggpht.com
+# . com.google.ios.youtube*
+# . com.google.ios.youtubemusic*
+# . YouTube*
+# . YouTubeMusic*
 
-   # vista
-    .vista.com
+# yts.mx (@!cn)
+.yts.mx
 
-   # vitalchek
-    .vitalchek.com
+# z
+# z-lib
+.z-lib.co
 
-   # vitalsource
-    .vitalsource.com
+# zillow (@!cn)
+.zillow.com
+.zillow.net
+.zillowgroup.com
+.zillowstatic.com
 
-   # volumio
-    .volumio.com
+# zoom (@!cn)
+.quibblezoomfable.com
 
-   # vpnmentor
-    .vpnmentor.com
+# zoominfo
+.zoominfo.com
 
-  # w
-   # wakenbakery
-    .wakenbakery.net
+# zrr
+.zrr.kr
 
-   # wallmama
-    .wallmama.com
-
-   # warframe
-    .warframe.com
-
-   # washoecountylibrary.us
-    .washoecountylibrary.us
-
-   # waterstones.com (@!cn)
-    .dwin1.com
-    .waterstones.co.uk
-    .waterstones.com
-
-   # wconcept
-    .wconcept.co.kr
-
-   # wd.bible
-    .endao.app
-    .sentry.yetell.net
-    .wd.bible
-
-   # webassign
-    .webassign.com
-
-   # webassign.net
-    .webassign.net
-
-   # weebly
-    .weebly.com
-
-   # wenxuecity
-    .wenxuecity.com
-
-   # wes.org
-    .applications.wes.org
-
-   # westernalliancebancorporation
-    .westernalliancebancorporation.com
-
-   # whalestonpool
-    .whalestonpool.com
-
-   # whatsapp
-    # . .whatsapp
-
-   # whoer.net
-    .whoer.net
-
-   # whosampled
-    .whosampled.com
-
-   # winscp.net
-    .cdn.winscp.net
-
-   # wise (@test)
-    .wise.com
-
-   # wisconsinregisteredagent.net
-    .wisconsinregisteredagent.net
-
-   # workos
-    .workos.com
-
-   # workspace(@!cn)
-    .workspace.com
-
-   # worldcat
-    .worldcat.org
-
-   # world-monitor (@test)
-    .world-monitor.com
-
-   # worldcat.org
-    .worldcat.org
-
-   # worldmonitor (@test)
-    .worldmonitor.app
-
-   # worldwidephotowalk
-    .worldwidephotowalk.com
-
-   # wowhead.com (@!cn)
-    .wowhead.com
-
-   # wsimg
-    .img1.wsimg.com
-    .isteam.wsimg.com
-
-  # x
-   # xbox
-    .xboxab.net
-    .xboxservice.com
-    .gamepass.com
-
-   # xhpro
-    .xhpro.live
-
-   # xiaoyakankan
-    .xiaoyakankan.com
-
-   # xiranjayzhao
-    .xiranjayzhao.com
-
-  # y
-   # yandex
-    .yandex.com
-    .yandex.disk
-    .yandex.ru
-
-    .disk.yandex.ru
-    .frontend.vh.yandex.ru
-
-   # yahoo
-    # . .yahoo
-
-    # .blogs.yahoo.co.jp
-    # .buy.yahoo.com.tw
-    # .duckduckgo-owned-server.yahoo.net
-    # .hk.knowledge.yahoo.com
-    # .hk.myblog.yahoo.com
-    # .hk.news.yahoo.com
-    # .hk.rd.yahoo.com
-    # .hk.search.yahoo.com
-    # .hk.video.news.yahoo.com
-    # .hk.yahoo.com
-    # .meme.yahoo.com
-    # .news.yahoo.com
-    # .page.bid.yahoo.com
-    # .pulse.yahoo.com
-    # .search.yahoo.co.jp
-    # .search.yahoo.com
-    # .tw.answers.yahoo.com
-    # .tw.bid.yahoo.com
-    # .tw.knowledge.yahoo.com
-    # .tw.mall.yahoo.com
-    # .tw.mobi.yahoo.com
-    # .tw.money.yahoo.com
-    # .tw.myblog.yahoo.com
-    # .tw.news.yahoo.com
-    # .tw.yahoo.com
-    # .upcoming.yahoo.com
-    # .video.yahoo.com
-
-   # ybtour.co.kr
-    .ybtour.co.kr
-
-   # yeggi (@!cn)
-    .yeggi.com
-
-   # youversion
-    .youversion.com
-    .youversionapi.com
-
-   # youtube
-    # .studio.youtube.com
-
-    # .yt3.ggpht.com
-    # .yt3.ggpht.com
-    # . com.google.ios.youtube*
-    # . com.google.ios.youtubemusic*
-    # . YouTube*
-    # . YouTubeMusic*
-
-   # yts.mx (@!cn)
-    .yts.mx
-
-  # z
-   # z-lib
-    .z-lib.co
-
-   # zillow (@!cn)
-    .zillow.com
-    .zillow.net
-    .zillowgroup.com
-    .zillowstatic.com
-
-   # zoom (@!cn)
-    .quibblezoomfable.com
-
-   # zoominfo
-    .zoominfo.com
-
-   # zrr
-    .zrr.kr
-
-   # zz9
-    .zz9.org
+# zz9
+.zz9.org
