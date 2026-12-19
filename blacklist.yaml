@@ -35,8 +35,8 @@ tun-excluded-routes = 10.0.0.0/8, 10.8.0.0/24, 100.64.0.0/10, 127.0.0.0/8, 169.2
   #     ii. The VPN tunnel itself (VPN 隧道本身)
   #     iii. Supported Formats: just IP
 
-dns-server = 233.5.5.5, 119.29.29.29, 180.76.76.76, system
-fallback-dns-server = 233.5.5.5, 119.29.29.29, 180.76.76.76, system
+dns-server = 223.5.5.5, 119.29.29.29, 180.76.76.76, system
+fallback-dns-server = 223.5.5.5, 119.29.29.29, 180.76.76.76, system
 # tls://unfiltered.adguard-dns.com, tls://jp01.dns4me.net, tls://dns.google, tls://223.5.5.5:853, tcp://208.67.222.222:443, https://public.dns.iij.jp/dns-query, https://doh.pub/dns-query, https://dns11.quad9.net/dns-query, https://dns.google/dns-query, https://dns.csaonline.de/dns-query, https://dns.cloudflare.com/dns-query, https://dns.alidns.com/dns-query, https://223.5.5.5/dns-query, https://1.0.0.1/dns-query, 8.8.8.8, 208.67.220.220, 114.114.114.114, 112.124.47.27, 1.0.0.1
 
 # Enable full IPv6 support
@@ -71,7 +71,6 @@ always-real-ip = adguardteam.github.io, adrules.top, anti-ad.net, local.adguard.
 # - '*.aliyun.com', - '+.aliyun.com', - '+.baidu.com', - '+.jd.com', - '+.music.163.com', - '+.music.migu.cn', - '+.music.tc.qq.com', - '+.nvgs.nvidia.cn', - '+.nvgs.nvidia.com', - '+.nvidia.cn', - '+.nvidia.com', - '+.qq.com', - '+.stream.qqmusic.qq.com', - '+.taobao.com', - '+.tmall.com', - '+.xboxlive.com', - '+.xiami.com', - '+.y.qq.com', - 'x1ds.xboxlive.com', - 'xbox.ipv6.microsoft.com', - 'xncsi.xboxlive.cn', - 'xncsi.xboxlive.com', - '*.msftconnecttest.com'
 
 # dns-fallback-system = false
-# icmp-auto-reply = true
 
 [Host]
 localhost = 127.0.0.1
